@@ -1,779 +1,9 @@
 {
-  "generated_at": "2026-12-03T21:10:33.124678+00:00",
-  "model_version": "v2.0-20261202",
+  "generated_at": "2026-12-08T22:02:40.645481+00:00",
+  "model_version": "v2.0-20261208",
   "season": 2026,
-  "n_games": 93,
+  "n_games": 79,
   "predictions": [
-    {
-      "game_id": "2026_13_KC_LA",
-      "season": 2026,
-      "week": 13,
-      "game_type": "REG",
-      "game_date": "2026-12-03",
-      "home_team": "LA",
-      "away_team": "KC",
-      "predicted_home_score": 21,
-      "predicted_away_score": 23,
-      "predicted_total": 44,
-      "predicted_spread": -2,
-      "range_home": [
-        11,
-        22
-      ],
-      "range_away": [
-        16,
-        23
-      ],
-      "confidence_score": 0.7002,
-      "confidence_label": "MEDIUM",
-      "confidence_breakdown": {
-        "model_agreement": 0.6899,
-        "feature_completeness": 0.9692,
-        "h2h_data_quality": 0.2
-      },
-      "book_spread": -1.5,
-      "book_total": 43.5,
-      "spread_edge": -0.5,
-      "total_edge": 0.5,
-      "spread_lean": "NONE",
-      "total_lean": "NONE",
-      "is_dome": 1,
-      "is_primetime": 1,
-      "is_international": 0,
-      "is_division_game": 0,
-      "top_features": {
-        "elo_gap": 72.17,
-        "elo_vs_spread": 4.39,
-        "home_off_epa_per_play_r8": 0.06,
-        "away_off_epa_per_play_r8": 0.1,
-        "home_def_epa_per_play_r8": -0.15,
-        "away_def_epa_per_play_r8": -0.09,
-        "home_qb_epa_per_att_r8": 0.11,
-        "away_qb_epa_per_att_r8": 0.16,
-        "home_qb_start_share": 1.0,
-        "away_qb_start_share": 1.0,
-        "rest_diff": 1.0,
-        "h2h_avg_margin": 0.0,
-        "h2h_n_games": 2.0
-      },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
-    },
-    {
-      "game_id": "2026_13_BUF_NE",
-      "season": 2026,
-      "week": 13,
-      "game_type": "REG",
-      "game_date": "2026-12-06",
-      "home_team": "NE",
-      "away_team": "BUF",
-      "predicted_home_score": 18,
-      "predicted_away_score": 26,
-      "predicted_total": 44,
-      "predicted_spread": -8,
-      "range_home": [
-        9,
-        19
-      ],
-      "range_away": [
-        18,
-        29
-      ],
-      "confidence_score": 0.7606,
-      "confidence_label": "HIGH",
-      "confidence_breakdown": {
-        "model_agreement": 0.6149,
-        "feature_completeness": 1.0,
-        "h2h_data_quality": 0.816
-      },
-      "book_spread": -8.5,
-      "book_total": 44.5,
-      "spread_edge": 0.5,
-      "total_edge": -0.5,
-      "spread_lean": "NONE",
-      "total_lean": "NONE",
-      "is_dome": 0,
-      "is_primetime": 0,
-      "is_international": 0,
-      "is_division_game": 1,
-      "top_features": {
-        "elo_gap": -274.79,
-        "elo_vs_spread": -2.49,
-        "home_off_epa_per_play_r8": 0.07,
-        "away_off_epa_per_play_r8": 0.08,
-        "home_def_epa_per_play_r8": 0.04,
-        "away_def_epa_per_play_r8": -0.11,
-        "home_qb_epa_per_att_r8": 0.21,
-        "away_qb_epa_per_att_r8": 0.06,
-        "home_qb_start_share": 0.0,
-        "away_qb_start_share": 1.0,
-        "rest_diff": -3.0,
-        "h2h_avg_margin": 0.59,
-        "h2h_n_games": 7.0
-      },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
-    },
-    {
-      "game_id": "2026_13_CAR_MIN",
-      "season": 2026,
-      "week": 13,
-      "game_type": "REG",
-      "game_date": "2026-12-06",
-      "home_team": "MIN",
-      "away_team": "CAR",
-      "predicted_home_score": 27,
-      "predicted_away_score": 19,
-      "predicted_total": 46,
-      "predicted_spread": 8,
-      "range_home": [
-        23,
-        28
-      ],
-      "range_away": [
-        16,
-        25
-      ],
-      "confidence_score": 0.8206,
-      "confidence_label": "HIGH",
-      "confidence_breakdown": {
-        "model_agreement": 0.7709,
-        "feature_completeness": 1.0,
-        "h2h_data_quality": 0.6441
-      },
-      "book_spread": 7.0,
-      "book_total": 44.5,
-      "spread_edge": 1.0,
-      "total_edge": 1.5,
-      "spread_lean": "NONE",
-      "total_lean": "NONE",
-      "is_dome": 1,
-      "is_primetime": 0,
-      "is_international": 0,
-      "is_division_game": 0,
-      "top_features": {
-        "elo_gap": 133.06,
-        "elo_vs_spread": -1.68,
-        "home_off_epa_per_play_r8": -0.11,
-        "away_off_epa_per_play_r8": 0.04,
-        "home_def_epa_per_play_r8": -0.06,
-        "away_def_epa_per_play_r8": 0.02,
-        "home_qb_epa_per_att_r8": -0.06,
-        "away_qb_epa_per_att_r8": 0.01,
-        "home_qb_start_share": 0.38,
-        "away_qb_start_share": 1.0,
-        "rest_diff": 1.0,
-        "h2h_avg_margin": 4.92,
-        "h2h_n_games": 3.0
-      },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
-    },
-    {
-      "game_id": "2026_13_CIN_CLE",
-      "season": 2026,
-      "week": 13,
-      "game_type": "REG",
-      "game_date": "2026-12-06",
-      "home_team": "CLE",
-      "away_team": "CIN",
-      "predicted_home_score": 18,
-      "predicted_away_score": 25,
-      "predicted_total": 43,
-      "predicted_spread": -7,
-      "range_home": [
-        10,
-        19
-      ],
-      "range_away": [
-        24,
-        27
-      ],
-      "confidence_score": 0.8698,
-      "confidence_label": "HIGH",
-      "confidence_breakdown": {
-        "model_agreement": 0.7632,
-        "feature_completeness": 1.0,
-        "h2h_data_quality": 1.0
-      },
-      "book_spread": -7.0,
-      "book_total": 42.5,
-      "spread_edge": 0.0,
-      "total_edge": 0.5,
-      "spread_lean": "NONE",
-      "total_lean": "NONE",
-      "is_dome": 0,
-      "is_primetime": 0,
-      "is_international": 0,
-      "is_division_game": 1,
-      "top_features": {
-        "elo_gap": -261.85,
-        "elo_vs_spread": -3.47,
-        "home_off_epa_per_play_r8": -0.05,
-        "away_off_epa_per_play_r8": 0.15,
-        "home_def_epa_per_play_r8": -0.03,
-        "away_def_epa_per_play_r8": 0.03,
-        "home_qb_epa_per_att_r8": -0.01,
-        "away_qb_epa_per_att_r8": 0.32,
-        "home_qb_start_share": 0.12,
-        "away_qb_start_share": 1.0,
-        "rest_diff": 0.0,
-        "h2h_avg_margin": -3.77,
-        "h2h_n_games": 6.0
-      },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
-    },
-    {
-      "game_id": "2026_13_DET_ATL",
-      "season": 2026,
-      "week": 13,
-      "game_type": "REG",
-      "game_date": "2026-12-06",
-      "home_team": "ATL",
-      "away_team": "DET",
-      "predicted_home_score": 25,
-      "predicted_away_score": 30,
-      "predicted_total": 55,
-      "predicted_spread": -5,
-      "range_home": [
-        18,
-        29
-      ],
-      "range_away": [
-        25,
-        31
-      ],
-      "confidence_score": 0.7747,
-      "confidence_label": "HIGH",
-      "confidence_breakdown": {
-        "model_agreement": 0.7206,
-        "feature_completeness": 1.0,
-        "h2h_data_quality": 0.5226
-      },
-      "book_spread": -5.5,
-      "book_total": 54.5,
-      "spread_edge": 0.5,
-      "total_edge": 0.5,
-      "spread_lean": "NONE",
-      "total_lean": "NONE",
-      "is_dome": 1,
-      "is_primetime": 0,
-      "is_international": 0,
-      "is_division_game": 0,
-      "top_features": {
-        "elo_gap": -317.82,
-        "elo_vs_spread": -7.21,
-        "home_off_epa_per_play_r8": -0.06,
-        "away_off_epa_per_play_r8": 0.12,
-        "home_def_epa_per_play_r8": 0.04,
-        "away_def_epa_per_play_r8": 0.01,
-        "home_qb_epa_per_att_r8": -0.12,
-        "away_qb_epa_per_att_r8": 0.16,
-        "home_qb_start_share": 1.0,
-        "away_qb_start_share": 1.0,
-        "rest_diff": -3.0,
-        "h2h_avg_margin": -3.24,
-        "h2h_n_games": 3.0
-      },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
-    },
-    {
-      "game_id": "2026_13_GB_NO",
-      "season": 2026,
-      "week": 13,
-      "game_type": "REG",
-      "game_date": "2026-12-06",
-      "home_team": "NO",
-      "away_team": "GB",
-      "predicted_home_score": 19,
-      "predicted_away_score": 26,
-      "predicted_total": 45,
-      "predicted_spread": -7,
-      "range_home": [
-        16,
-        21
-      ],
-      "range_away": [
-        23,
-        35
-      ],
-      "confidence_score": 0.7528,
-      "confidence_label": "HIGH",
-      "confidence_breakdown": {
-        "model_agreement": 0.6489,
-        "feature_completeness": 1.0,
-        "h2h_data_quality": 0.6389
-      },
-      "book_spread": -5.5,
-      "book_total": 43.5,
-      "spread_edge": -1.5,
-      "total_edge": 1.5,
-      "spread_lean": "NONE",
-      "total_lean": "NONE",
-      "is_dome": 1,
-      "is_primetime": 0,
-      "is_international": 0,
-      "is_division_game": 0,
-      "top_features": {
-        "elo_gap": -166.73,
-        "elo_vs_spread": -1.17,
-        "home_off_epa_per_play_r8": -0.09,
-        "away_off_epa_per_play_r8": 0.01,
-        "home_def_epa_per_play_r8": 0.0,
-        "away_def_epa_per_play_r8": -0.07,
-        "home_qb_epa_per_att_r8": -0.04,
-        "away_qb_epa_per_att_r8": 0.18,
-        "home_qb_start_share": 0.0,
-        "away_qb_start_share": 1.0,
-        "rest_diff": -4.0,
-        "h2h_avg_margin": -3.3,
-        "h2h_n_games": 4.0
-      },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
-    },
-    {
-      "game_id": "2026_13_HOU_PIT",
-      "season": 2026,
-      "week": 13,
-      "game_type": "REG",
-      "game_date": "2026-12-06",
-      "home_team": "PIT",
-      "away_team": "HOU",
-      "predicted_home_score": 18,
-      "predicted_away_score": 20,
-      "predicted_total": 38,
-      "predicted_spread": -2,
-      "range_home": [
-        12,
-        23
-      ],
-      "range_away": [
-        20,
-        22
-      ],
-      "confidence_score": 0.8345,
-      "confidence_label": "HIGH",
-      "confidence_breakdown": {
-        "model_agreement": 0.7994,
-        "feature_completeness": 1.0,
-        "h2h_data_quality": 0.6319
-      },
-      "book_spread": -2.5,
-      "book_total": 37.5,
-      "spread_edge": 0.5,
-      "total_edge": 0.5,
-      "spread_lean": "NONE",
-      "total_lean": "NONE",
-      "is_dome": 0,
-      "is_primetime": 1,
-      "is_international": 0,
-      "is_division_game": 0,
-      "top_features": {
-        "elo_gap": 89.2,
-        "elo_vs_spread": 6.07,
-        "home_off_epa_per_play_r8": 0.01,
-        "away_off_epa_per_play_r8": 0.08,
-        "home_def_epa_per_play_r8": -0.06,
-        "away_def_epa_per_play_r8": -0.03,
-        "home_qb_epa_per_att_r8": 0.03,
-        "away_qb_epa_per_att_r8": 0.22,
-        "home_qb_start_share": 0.12,
-        "away_qb_start_share": 1.0,
-        "rest_diff": 2.0,
-        "h2h_avg_margin": -13.7,
-        "h2h_n_games": 3.0
-      },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
-    },
-    {
-      "game_id": "2026_13_JAX_CHI",
-      "season": 2026,
-      "week": 13,
-      "game_type": "REG",
-      "game_date": "2026-12-06",
-      "home_team": "CHI",
-      "away_team": "JAX",
-      "predicted_home_score": 26,
-      "predicted_away_score": 21,
-      "predicted_total": 47,
-      "predicted_spread": 5,
-      "range_home": [
-        24,
-        32
-      ],
-      "range_away": [
-        18,
-        25
-      ],
-      "confidence_score": 0.7987,
-      "confidence_label": "HIGH",
-      "confidence_breakdown": {
-        "model_agreement": 0.7158,
-        "feature_completeness": 1.0,
-        "h2h_data_quality": 0.7
-      },
-      "book_spread": 3.0,
-      "book_total": 44.5,
-      "spread_edge": 2.0,
-      "total_edge": 2.5,
-      "spread_lean": "NONE",
-      "total_lean": "NONE",
-      "is_dome": 0,
-      "is_primetime": 0,
-      "is_international": 0,
-      "is_division_game": 0,
-      "top_features": {
-        "elo_gap": 83.3,
-        "elo_vs_spread": 0.33,
-        "home_off_epa_per_play_r8": -0.02,
-        "away_off_epa_per_play_r8": 0.11,
-        "home_def_epa_per_play_r8": -0.03,
-        "away_def_epa_per_play_r8": -0.1,
-        "home_qb_epa_per_att_r8": 0.06,
-        "away_qb_epa_per_att_r8": 0.25,
-        "home_qb_start_share": 0.75,
-        "away_qb_start_share": 1.0,
-        "rest_diff": 3.0,
-        "h2h_avg_margin": 14.96,
-        "h2h_n_games": 3.0
-      },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
-    },
-    {
-      "game_id": "2026_13_LAC_TB",
-      "season": 2026,
-      "week": 13,
-      "game_type": "REG",
-      "game_date": "2026-12-06",
-      "home_team": "TB",
-      "away_team": "LAC",
-      "predicted_home_score": 24,
-      "predicted_away_score": 17,
-      "predicted_total": 41,
-      "predicted_spread": 7,
-      "range_home": [
-        23,
-        29
-      ],
-      "range_away": [
-        16,
-        23
-      ],
-      "confidence_score": 0.841,
-      "confidence_label": "HIGH",
-      "confidence_breakdown": {
-        "model_agreement": 0.8112,
-        "feature_completeness": 1.0,
-        "h2h_data_quality": 0.6319
-      },
-      "book_spread": 6.0,
-      "book_total": 40.5,
-      "spread_edge": 1.0,
-      "total_edge": 0.5,
-      "spread_lean": "NONE",
-      "total_lean": "NONE",
-      "is_dome": 0,
-      "is_primetime": 0,
-      "is_international": 0,
-      "is_division_game": 0,
-      "top_features": {
-        "elo_gap": 149.92,
-        "elo_vs_spread": -0.0,
-        "home_off_epa_per_play_r8": -0.03,
-        "away_off_epa_per_play_r8": -0.15,
-        "home_def_epa_per_play_r8": -0.05,
-        "away_def_epa_per_play_r8": 0.04,
-        "home_qb_epa_per_att_r8": -0.24,
-        "away_qb_epa_per_att_r8": -0.22,
-        "home_qb_start_share": 0.62,
-        "away_qb_start_share": 0.12,
-        "rest_diff": -1.0,
-        "h2h_avg_margin": 11.87,
-        "h2h_n_games": 3.0
-      },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
-    },
-    {
-      "game_id": "2026_13_MIA_DEN",
-      "season": 2026,
-      "week": 13,
-      "game_type": "REG",
-      "game_date": "2026-12-06",
-      "home_team": "DEN",
-      "away_team": "MIA",
-      "predicted_home_score": 28,
-      "predicted_away_score": 9,
-      "predicted_total": 37,
-      "predicted_spread": 19,
-      "range_home": [
-        22,
-        36
-      ],
-      "range_away": [
-        7,
-        18
-      ],
-      "confidence_score": 0.6267,
-      "confidence_label": "MEDIUM",
-      "confidence_breakdown": {
-        "model_agreement": 0.5395,
-        "feature_completeness": 1.0,
-        "h2h_data_quality": 0.2
-      },
-      "book_spread": 16.5,
-      "book_total": 36.5,
-      "spread_edge": 2.5,
-      "total_edge": 0.5,
-      "spread_lean": "NONE",
-      "total_lean": "NONE",
-      "is_dome": 0,
-      "is_primetime": 0,
-      "is_international": 0,
-      "is_division_game": 0,
-      "top_features": {
-        "elo_gap": 420.01,
-        "elo_vs_spread": 0.3,
-        "home_off_epa_per_play_r8": -0.02,
-        "away_off_epa_per_play_r8": -0.11,
-        "home_def_epa_per_play_r8": -0.03,
-        "away_def_epa_per_play_r8": -0.0,
-        "home_qb_epa_per_att_r8": -0.02,
-        "away_qb_epa_per_att_r8": -0.22,
-        "home_qb_start_share": 1.0,
-        "away_qb_start_share": 0.38,
-        "rest_diff": 2.0,
-        "h2h_avg_margin": 0.0,
-        "h2h_n_games": 2.0
-      },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
-    },
-    {
-      "game_id": "2026_13_PHI_ARI",
-      "season": 2026,
-      "week": 13,
-      "game_type": "REG",
-      "game_date": "2026-12-06",
-      "home_team": "ARI",
-      "away_team": "PHI",
-      "predicted_home_score": 17,
-      "predicted_away_score": 20,
-      "predicted_total": 37,
-      "predicted_spread": -3,
-      "range_home": [
-        14,
-        20
-      ],
-      "range_away": [
-        13,
-        26
-      ],
-      "confidence_score": 0.7716,
-      "confidence_label": "HIGH",
-      "confidence_breakdown": {
-        "model_agreement": 0.6917,
-        "feature_completeness": 1.0,
-        "h2h_data_quality": 0.6076
-      },
-      "book_spread": -4.5,
-      "book_total": 38.5,
-      "spread_edge": 1.5,
-      "total_edge": -1.5,
-      "spread_lean": "NONE",
-      "total_lean": "NONE",
-      "is_dome": 1,
-      "is_primetime": 0,
-      "is_international": 0,
-      "is_division_game": 0,
-      "top_features": {
-        "elo_gap": -48.99,
-        "elo_vs_spread": 2.54,
-        "home_off_epa_per_play_r8": -0.12,
-        "away_off_epa_per_play_r8": -0.12,
-        "home_def_epa_per_play_r8": 0.09,
-        "away_def_epa_per_play_r8": 0.05,
-        "home_qb_epa_per_att_r8": -0.28,
-        "away_qb_epa_per_att_r8": -0.14,
-        "home_qb_start_share": 0.0,
-        "away_qb_start_share": 0.38,
-        "rest_diff": -3.0,
-        "h2h_avg_margin": 2.2,
-        "h2h_n_games": 3.0
-      },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
-    },
-    {
-      "game_id": "2026_13_SF_NYG",
-      "season": 2026,
-      "week": 13,
-      "game_type": "REG",
-      "game_date": "2026-12-06",
-      "home_team": "NYG",
-      "away_team": "SF",
-      "predicted_home_score": 21,
-      "predicted_away_score": 28,
-      "predicted_total": 49,
-      "predicted_spread": -7,
-      "range_home": [
-        20,
-        23
-      ],
-      "range_away": [
-        24,
-        28
-      ],
-      "confidence_score": 0.8738,
-      "confidence_label": "HIGH",
-      "confidence_breakdown": {
-        "model_agreement": 0.9007,
-        "feature_completeness": 1.0,
-        "h2h_data_quality": 0.5226
-      },
-      "book_spread": -6.5,
-      "book_total": 46.5,
-      "spread_edge": -0.5,
-      "total_edge": 2.5,
-      "spread_lean": "NONE",
-      "total_lean": "NONE",
-      "is_dome": 0,
-      "is_primetime": 0,
-      "is_international": 0,
-      "is_division_game": 0,
-      "top_features": {
-        "elo_gap": -290.29,
-        "elo_vs_spread": -5.11,
-        "home_off_epa_per_play_r8": 0.01,
-        "away_off_epa_per_play_r8": 0.14,
-        "home_def_epa_per_play_r8": -0.05,
-        "away_def_epa_per_play_r8": -0.06,
-        "home_qb_epa_per_att_r8": 0.02,
-        "away_qb_epa_per_att_r8": 0.26,
-        "home_qb_start_share": 0.62,
-        "away_qb_start_share": 0.88,
-        "rest_diff": 0.0,
-        "h2h_avg_margin": -13.06,
-        "h2h_n_games": 3.0
-      },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
-    },
-    {
-      "game_id": "2026_13_WAS_TEN",
-      "season": 2026,
-      "week": 13,
-      "game_type": "REG",
-      "game_date": "2026-12-06",
-      "home_team": "TEN",
-      "away_team": "WAS",
-      "predicted_home_score": 21,
-      "predicted_away_score": 24,
-      "predicted_total": 45,
-      "predicted_spread": -3,
-      "range_home": [
-        12,
-        23
-      ],
-      "range_away": [
-        24,
-        28
-      ],
-      "confidence_score": 0.7834,
-      "confidence_label": "HIGH",
-      "confidence_breakdown": {
-        "model_agreement": 0.7364,
-        "feature_completeness": 1.0,
-        "h2h_data_quality": 0.5226
-      },
-      "book_spread": -3.5,
-      "book_total": 43.5,
-      "spread_edge": 0.5,
-      "total_edge": 1.5,
-      "spread_lean": "NONE",
-      "total_lean": "NONE",
-      "is_dome": 0,
-      "is_primetime": 0,
-      "is_international": 0,
-      "is_division_game": 0,
-      "top_features": {
-        "elo_gap": -265.0,
-        "elo_vs_spread": -7.1,
-        "home_off_epa_per_play_r8": -0.06,
-        "away_off_epa_per_play_r8": -0.03,
-        "home_def_epa_per_play_r8": 0.15,
-        "away_def_epa_per_play_r8": -0.01,
-        "home_qb_epa_per_att_r8": -0.04,
-        "away_qb_epa_per_att_r8": -0.05,
-        "home_qb_start_share": 1.0,
-        "away_qb_start_share": 0.88,
-        "rest_diff": 0.0,
-        "h2h_avg_margin": -3.7,
-        "h2h_n_games": 3.0
-      },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
-    },
-    {
-      "game_id": "2026_13_DAL_SEA",
-      "season": 2026,
-      "week": 13,
-      "game_type": "REG",
-      "game_date": "2026-12-07",
-      "home_team": "SEA",
-      "away_team": "DAL",
-      "predicted_home_score": 30,
-      "predicted_away_score": 23,
-      "predicted_total": 53,
-      "predicted_spread": 7,
-      "range_home": [
-        15,
-        30
-      ],
-      "range_away": [
-        22,
-        28
-      ],
-      "confidence_score": 0.7237,
-      "confidence_label": "MEDIUM",
-      "confidence_breakdown": {
-        "model_agreement": 0.7159,
-        "feature_completeness": 1.0,
-        "h2h_data_quality": 0.2
-      },
-      "book_spread": 6.5,
-      "book_total": 51.5,
-      "spread_edge": 0.5,
-      "total_edge": 1.5,
-      "spread_lean": "NONE",
-      "total_lean": "NONE",
-      "is_dome": 0,
-      "is_primetime": 1,
-      "is_international": 0,
-      "is_division_game": 0,
-      "top_features": {
-        "elo_gap": 256.56,
-        "elo_vs_spread": 3.76,
-        "home_off_epa_per_play_r8": -0.05,
-        "away_off_epa_per_play_r8": 0.12,
-        "home_def_epa_per_play_r8": -0.07,
-        "away_def_epa_per_play_r8": 0.08,
-        "home_qb_epa_per_att_r8": 0.0,
-        "away_qb_epa_per_att_r8": 0.21,
-        "home_qb_start_share": 0.5,
-        "away_qb_start_share": 1.0,
-        "rest_diff": -3.0,
-        "h2h_avg_margin": 0.0,
-        "h2h_n_games": 2.0
-      },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
-    },
     {
       "game_id": "2026_14_MIN_NE",
       "season": 2026,
@@ -782,29 +12,29 @@
       "game_date": "2026-12-10",
       "home_team": "NE",
       "away_team": "MIN",
-      "predicted_home_score": 17,
-      "predicted_away_score": 24,
-      "predicted_total": 41,
-      "predicted_spread": -7,
+      "predicted_home_score": 18,
+      "predicted_away_score": 22,
+      "predicted_total": 40,
+      "predicted_spread": -4,
       "range_home": [
-        7,
-        19
+        14,
+        20
       ],
       "range_away": [
-        17,
-        25
+        15,
+        23
       ],
-      "confidence_score": 0.6999,
-      "confidence_label": "MEDIUM",
+      "confidence_score": 0.7553,
+      "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.6725,
+        "model_agreement": 0.7733,
         "feature_completeness": 1.0,
         "h2h_data_quality": 0.2
       },
-      "book_spread": -6.5,
+      "book_spread": -4.5,
       "book_total": 39.5,
-      "spread_edge": -0.5,
-      "total_edge": 1.5,
+      "spread_edge": 0.5,
+      "total_edge": 0.5,
       "spread_lean": "NONE",
       "total_lean": "NONE",
       "is_dome": 0,
@@ -812,22 +42,22 @@
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": -110.62,
-        "elo_vs_spread": 2.08,
-        "home_off_epa_per_play_r8": 0.07,
-        "away_off_epa_per_play_r8": -0.11,
+        "elo_gap": -111.69,
+        "elo_vs_spread": 0.03,
+        "home_off_epa_per_play_r8": 0.06,
+        "away_off_epa_per_play_r8": -0.08,
         "home_def_epa_per_play_r8": 0.04,
-        "away_def_epa_per_play_r8": -0.06,
-        "home_qb_epa_per_att_r8": 0.21,
-        "away_qb_epa_per_att_r8": -0.06,
-        "home_qb_start_share": 0.0,
-        "away_qb_start_share": 0.38,
+        "away_def_epa_per_play_r8": -0.03,
+        "home_qb_epa_per_att_r8": 0.19,
+        "away_qb_epa_per_att_r8": -0.03,
+        "home_qb_start_share": 0.12,
+        "away_qb_start_share": 0.5,
         "rest_diff": 0.0,
         "h2h_avg_margin": 0.0,
         "h2h_n_games": 2.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_14_ATL_CLE",
@@ -837,29 +67,29 @@
       "game_date": "2026-12-13",
       "home_team": "CLE",
       "away_team": "ATL",
-      "predicted_home_score": 21,
-      "predicted_away_score": 20,
-      "predicted_total": 41,
-      "predicted_spread": 1,
+      "predicted_home_score": 20,
+      "predicted_away_score": 15,
+      "predicted_total": 35,
+      "predicted_spread": 5,
       "range_home": [
         13,
-        22
+        25
       ],
       "range_away": [
-        19,
-        26
+        15,
+        20
       ],
-      "confidence_score": 0.7439,
-      "confidence_label": "HIGH",
+      "confidence_score": 0.7256,
+      "confidence_label": "MEDIUM",
       "confidence_breakdown": {
-        "model_agreement": 0.7526,
+        "model_agreement": 0.7193,
         "feature_completeness": 1.0,
         "h2h_data_quality": 0.2
       },
-      "book_spread": 1.5,
-      "book_total": 40.5,
-      "spread_edge": -0.5,
-      "total_edge": 0.5,
+      "book_spread": 4.5,
+      "book_total": 35.5,
+      "spread_edge": 0.5,
+      "total_edge": -0.5,
       "spread_lean": "NONE",
       "total_lean": "NONE",
       "is_dome": 0,
@@ -867,22 +97,22 @@
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": 74.79,
-        "elo_vs_spread": 1.49,
+        "elo_gap": 167.45,
+        "elo_vs_spread": 2.2,
         "home_off_epa_per_play_r8": -0.05,
-        "away_off_epa_per_play_r8": -0.06,
-        "home_def_epa_per_play_r8": -0.03,
+        "away_off_epa_per_play_r8": -0.13,
+        "home_def_epa_per_play_r8": -0.06,
         "away_def_epa_per_play_r8": 0.04,
         "home_qb_epa_per_att_r8": -0.01,
-        "away_qb_epa_per_att_r8": -0.12,
-        "home_qb_start_share": 0.12,
+        "away_qb_epa_per_att_r8": -0.2,
+        "home_qb_start_share": 0.25,
         "away_qb_start_share": 1.0,
         "rest_diff": 0.0,
         "h2h_avg_margin": 0.0,
         "h2h_n_games": 2.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_14_BUF_GB",
@@ -892,29 +122,29 @@
       "game_date": "2026-12-13",
       "home_team": "GB",
       "away_team": "BUF",
-      "predicted_home_score": 22,
-      "predicted_away_score": 24,
-      "predicted_total": 46,
-      "predicted_spread": -2,
+      "predicted_home_score": 24,
+      "predicted_away_score": 27,
+      "predicted_total": 51,
+      "predicted_spread": -3,
       "range_home": [
-        16,
-        26
+        19,
+        30
       ],
       "range_away": [
-        20,
-        28
+        22,
+        27
       ],
-      "confidence_score": 0.7108,
-      "confidence_label": "MEDIUM",
+      "confidence_score": 0.7437,
+      "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.6923,
+        "model_agreement": 0.7521,
         "feature_completeness": 1.0,
         "h2h_data_quality": 0.2
       },
-      "book_spread": -3.0,
-      "book_total": 46.5,
-      "spread_edge": 1.0,
-      "total_edge": -0.5,
+      "book_spread": -2.5,
+      "book_total": 49.5,
+      "spread_edge": -0.5,
+      "total_edge": 1.5,
       "spread_lean": "NONE",
       "total_lean": "NONE",
       "is_dome": 0,
@@ -922,22 +152,22 @@
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": -294.49,
-        "elo_vs_spread": -8.78,
-        "home_off_epa_per_play_r8": 0.01,
+        "elo_gap": -235.47,
+        "elo_vs_spread": -6.92,
+        "home_off_epa_per_play_r8": 0.02,
         "away_off_epa_per_play_r8": 0.08,
         "home_def_epa_per_play_r8": -0.07,
-        "away_def_epa_per_play_r8": -0.11,
-        "home_qb_epa_per_att_r8": 0.18,
-        "away_qb_epa_per_att_r8": 0.06,
+        "away_def_epa_per_play_r8": -0.12,
+        "home_qb_epa_per_att_r8": 0.19,
+        "away_qb_epa_per_att_r8": 0.05,
         "home_qb_start_share": 1.0,
         "away_qb_start_share": 1.0,
         "rest_diff": 0.0,
         "h2h_avg_margin": 0.0,
         "h2h_n_games": 2.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_14_CHI_MIA",
@@ -948,27 +178,27 @@
       "home_team": "MIA",
       "away_team": "CHI",
       "predicted_home_score": 14,
-      "predicted_away_score": 32,
-      "predicted_total": 46,
-      "predicted_spread": -18,
+      "predicted_away_score": 31,
+      "predicted_total": 45,
+      "predicted_spread": -17,
       "range_home": [
         13,
         20
       ],
       "range_away": [
-        26,
-        32
+        25,
+        34
       ],
-      "confidence_score": 0.7815,
-      "confidence_label": "HIGH",
+      "confidence_score": 0.7268,
+      "confidence_label": "MEDIUM",
       "confidence_breakdown": {
-        "model_agreement": 0.8209,
+        "model_agreement": 0.7215,
         "feature_completeness": 1.0,
         "h2h_data_quality": 0.2
       },
-      "book_spread": -15.5,
-      "book_total": 44.5,
-      "spread_edge": -2.5,
+      "book_spread": -16.5,
+      "book_total": 43.5,
+      "spread_edge": -0.5,
       "total_edge": 1.5,
       "spread_lean": "NONE",
       "total_lean": "NONE",
@@ -977,22 +207,22 @@
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": -540.96,
-        "elo_vs_spread": -6.14,
-        "home_off_epa_per_play_r8": -0.11,
+        "elo_gap": -595.48,
+        "elo_vs_spread": -7.32,
+        "home_off_epa_per_play_r8": -0.1,
         "away_off_epa_per_play_r8": -0.02,
-        "home_def_epa_per_play_r8": -0.0,
-        "away_def_epa_per_play_r8": -0.03,
-        "home_qb_epa_per_att_r8": -0.22,
-        "away_qb_epa_per_att_r8": 0.06,
-        "home_qb_start_share": 0.38,
-        "away_qb_start_share": 0.75,
+        "home_def_epa_per_play_r8": 0.04,
+        "away_def_epa_per_play_r8": -0.05,
+        "home_qb_epa_per_att_r8": -0.17,
+        "away_qb_epa_per_att_r8": 0.05,
+        "home_qb_start_share": 0.5,
+        "away_qb_start_share": 0.88,
         "rest_diff": 0.0,
         "h2h_avg_margin": 0.0,
         "h2h_n_games": 2.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_14_DEN_NYJ",
@@ -1002,29 +232,29 @@
       "game_date": "2026-12-13",
       "home_team": "NYJ",
       "away_team": "DEN",
-      "predicted_home_score": 20,
+      "predicted_home_score": 21,
       "predicted_away_score": 23,
-      "predicted_total": 43,
-      "predicted_spread": -3,
+      "predicted_total": 44,
+      "predicted_spread": -2,
       "range_home": [
-        18,
-        24
+        20,
+        23
       ],
       "range_away": [
-        19,
-        24
+        16,
+        25
       ],
-      "confidence_score": 0.9098,
+      "confidence_score": 0.881,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.8389,
+        "model_agreement": 0.7865,
         "feature_completeness": 1.0,
         "h2h_data_quality": 0.9896
       },
-      "book_spread": -3.5,
+      "book_spread": -3.0,
       "book_total": 42.5,
-      "spread_edge": 0.5,
-      "total_edge": 0.5,
+      "spread_edge": 1.0,
+      "total_edge": 1.5,
       "spread_lean": "NONE",
       "total_lean": "NONE",
       "is_dome": 0,
@@ -1032,22 +262,22 @@
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": -295.74,
-        "elo_vs_spread": -8.33,
+        "elo_gap": -304.53,
+        "elo_vs_spread": -9.18,
         "home_off_epa_per_play_r8": -0.01,
-        "away_off_epa_per_play_r8": -0.02,
+        "away_off_epa_per_play_r8": 0.0,
         "home_def_epa_per_play_r8": 0.06,
-        "away_def_epa_per_play_r8": -0.03,
+        "away_def_epa_per_play_r8": -0.06,
         "home_qb_epa_per_att_r8": 0.09,
-        "away_qb_epa_per_att_r8": -0.02,
+        "away_qb_epa_per_att_r8": 0.04,
         "home_qb_start_share": 1.0,
         "away_qb_start_share": 1.0,
         "rest_diff": 7.0,
         "h2h_avg_margin": -2.21,
         "h2h_n_games": 6.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_14_HOU_WAS",
@@ -1057,27 +287,27 @@
       "game_date": "2026-12-13",
       "home_team": "WAS",
       "away_team": "HOU",
-      "predicted_home_score": 23,
-      "predicted_away_score": 25,
-      "predicted_total": 48,
+      "predicted_home_score": 22,
+      "predicted_away_score": 24,
+      "predicted_total": 46,
       "predicted_spread": -2,
       "range_home": [
-        20,
-        25
+        19,
+        22
       ],
       "range_away": [
-        23,
-        26
+        20,
+        27
       ],
-      "confidence_score": 0.8176,
+      "confidence_score": 0.794,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.8865,
+        "model_agreement": 0.8436,
         "feature_completeness": 1.0,
         "h2h_data_quality": 0.2
       },
       "book_spread": -2.5,
-      "book_total": 46.5,
+      "book_total": 44.5,
       "spread_edge": 0.5,
       "total_edge": 1.5,
       "spread_lean": "NONE",
@@ -1087,22 +317,22 @@
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": -72.16,
-        "elo_vs_spread": -0.39,
-        "home_off_epa_per_play_r8": -0.03,
-        "away_off_epa_per_play_r8": 0.08,
-        "home_def_epa_per_play_r8": -0.01,
-        "away_def_epa_per_play_r8": -0.03,
-        "home_qb_epa_per_att_r8": -0.05,
-        "away_qb_epa_per_att_r8": 0.22,
-        "home_qb_start_share": 0.88,
+        "elo_gap": -110.61,
+        "elo_vs_spread": -1.92,
+        "home_off_epa_per_play_r8": -0.0,
+        "away_off_epa_per_play_r8": 0.06,
+        "home_def_epa_per_play_r8": 0.01,
+        "away_def_epa_per_play_r8": -0.04,
+        "home_qb_epa_per_att_r8": -0.0,
+        "away_qb_epa_per_att_r8": 0.18,
+        "home_qb_start_share": 1.0,
         "away_qb_start_share": 1.0,
         "rest_diff": 0.0,
         "h2h_avg_margin": 0.0,
         "h2h_n_games": 2.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_14_IND_PHI",
@@ -1117,24 +347,24 @@
       "predicted_total": 42,
       "predicted_spread": 4,
       "range_home": [
-        17,
-        24
+        18,
+        23
       ],
       "range_away": [
-        15,
+        16,
         21
       ],
-      "confidence_score": 0.7611,
+      "confidence_score": 0.8123,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.7839,
+        "model_agreement": 0.8769,
         "feature_completeness": 1.0,
         "h2h_data_quality": 0.2
       },
-      "book_spread": 3.5,
-      "book_total": 42.5,
-      "spread_edge": 0.5,
-      "total_edge": -0.5,
+      "book_spread": 3.0,
+      "book_total": 41.5,
+      "spread_edge": 1.0,
+      "total_edge": 0.5,
       "spread_lean": "NONE",
       "total_lean": "NONE",
       "is_dome": 0,
@@ -1142,22 +372,22 @@
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": 39.73,
-        "elo_vs_spread": -1.91,
-        "home_off_epa_per_play_r8": -0.12,
+        "elo_gap": 23.16,
+        "elo_vs_spread": -2.07,
+        "home_off_epa_per_play_r8": -0.08,
         "away_off_epa_per_play_r8": -0.15,
         "home_def_epa_per_play_r8": 0.05,
         "away_def_epa_per_play_r8": 0.02,
-        "home_qb_epa_per_att_r8": -0.14,
+        "home_qb_epa_per_att_r8": -0.12,
         "away_qb_epa_per_att_r8": -0.23,
-        "home_qb_start_share": 0.38,
+        "home_qb_start_share": 0.5,
         "away_qb_start_share": 0.12,
         "rest_diff": -7.0,
         "h2h_avg_margin": 0.0,
         "h2h_n_games": 2.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_14_KC_CIN",
@@ -1167,29 +397,29 @@
       "game_date": "2026-12-13",
       "home_team": "CIN",
       "away_team": "KC",
-      "predicted_home_score": 26,
-      "predicted_away_score": 24,
-      "predicted_total": 50,
-      "predicted_spread": 2,
+      "predicted_home_score": 23,
+      "predicted_away_score": 26,
+      "predicted_total": 49,
+      "predicted_spread": -3,
       "range_home": [
-        15,
-        26
+        14,
+        24
       ],
       "range_away": [
-        17,
+        21,
         26
       ],
-      "confidence_score": 0.8512,
+      "confidence_score": 0.8887,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.737,
+        "model_agreement": 0.8053,
         "feature_completeness": 1.0,
         "h2h_data_quality": 0.9722
       },
-      "book_spread": 1.5,
-      "book_total": 49.5,
-      "spread_edge": 0.5,
-      "total_edge": 0.5,
+      "book_spread": -2.5,
+      "book_total": 47.5,
+      "spread_edge": -0.5,
+      "total_edge": 1.5,
       "spread_lean": "NONE",
       "total_lean": "NONE",
       "is_dome": 0,
@@ -1197,22 +427,22 @@
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": 75.87,
-        "elo_vs_spread": 1.53,
-        "home_off_epa_per_play_r8": 0.15,
-        "away_off_epa_per_play_r8": 0.1,
-        "home_def_epa_per_play_r8": 0.03,
-        "away_def_epa_per_play_r8": -0.09,
-        "home_qb_epa_per_att_r8": 0.32,
-        "away_qb_epa_per_att_r8": 0.16,
+        "elo_gap": -58.05,
+        "elo_vs_spread": 0.18,
+        "home_off_epa_per_play_r8": 0.13,
+        "away_off_epa_per_play_r8": 0.09,
+        "home_def_epa_per_play_r8": 0.02,
+        "away_def_epa_per_play_r8": -0.11,
+        "home_qb_epa_per_att_r8": 0.29,
+        "away_qb_epa_per_att_r8": 0.17,
         "home_qb_start_share": 1.0,
         "away_qb_start_share": 1.0,
         "rest_diff": -3.0,
         "h2h_avg_margin": -1.17,
         "h2h_n_games": 6.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_14_LAC_LV",
@@ -1222,28 +452,28 @@
       "game_date": "2026-12-13",
       "home_team": "LV",
       "away_team": "LAC",
-      "predicted_home_score": 23,
+      "predicted_home_score": 24,
       "predicted_away_score": 20,
-      "predicted_total": 43,
-      "predicted_spread": 3,
+      "predicted_total": 44,
+      "predicted_spread": 4,
       "range_home": [
-        20,
+        19,
         25
       ],
       "range_away": [
-        19,
+        20,
         23
       ],
-      "confidence_score": 0.886,
+      "confidence_score": 0.9042,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.8524,
+        "model_agreement": 0.8854,
         "feature_completeness": 1.0,
         "h2h_data_quality": 0.7812
       },
       "book_spread": 3.0,
-      "book_total": 42.5,
-      "spread_edge": 0.0,
+      "book_total": 43.5,
+      "spread_edge": 1.0,
       "total_edge": 0.5,
       "spread_lean": "NONE",
       "total_lean": "NONE",
@@ -1252,22 +482,22 @@
       "is_international": 0,
       "is_division_game": 1,
       "top_features": {
-        "elo_gap": 140.65,
-        "elo_vs_spread": 2.63,
+        "elo_gap": 165.6,
+        "elo_vs_spread": 3.62,
         "home_off_epa_per_play_r8": -0.04,
         "away_off_epa_per_play_r8": -0.15,
         "home_def_epa_per_play_r8": 0.15,
-        "away_def_epa_per_play_r8": 0.04,
+        "away_def_epa_per_play_r8": 0.06,
         "home_qb_epa_per_att_r8": 0.09,
-        "away_qb_epa_per_att_r8": -0.22,
+        "away_qb_epa_per_att_r8": -0.19,
         "home_qb_start_share": 0.38,
-        "away_qb_start_share": 0.12,
+        "away_qb_start_share": 0.88,
         "rest_diff": 7.0,
         "h2h_avg_margin": -1.56,
         "h2h_n_games": 7.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_14_LA_SF",
@@ -1278,28 +508,28 @@
       "home_team": "SF",
       "away_team": "LA",
       "predicted_home_score": 26,
-      "predicted_away_score": 22,
-      "predicted_total": 48,
-      "predicted_spread": 4,
+      "predicted_away_score": 21,
+      "predicted_total": 47,
+      "predicted_spread": 5,
       "range_home": [
-        24,
+        17,
         27
       ],
       "range_away": [
-        20,
-        29
+        19,
+        24
       ],
-      "confidence_score": 0.8962,
+      "confidence_score": 0.8634,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.8281,
+        "model_agreement": 0.7685,
         "feature_completeness": 0.9692,
         "h2h_data_quality": 1.0
       },
-      "book_spread": 3.5,
+      "book_spread": 5.5,
       "book_total": 46.5,
-      "spread_edge": 0.5,
-      "total_edge": 1.5,
+      "spread_edge": -0.5,
+      "total_edge": 0.5,
       "spread_lean": "NONE",
       "total_lean": "NONE",
       "is_dome": 0,
@@ -1307,22 +537,22 @@
       "is_international": 0,
       "is_division_game": 1,
       "top_features": {
-        "elo_gap": 130.31,
-        "elo_vs_spread": 1.71,
-        "home_off_epa_per_play_r8": 0.14,
-        "away_off_epa_per_play_r8": 0.06,
+        "elo_gap": 194.66,
+        "elo_vs_spread": 2.29,
+        "home_off_epa_per_play_r8": 0.16,
+        "away_off_epa_per_play_r8": 0.05,
         "home_def_epa_per_play_r8": -0.06,
-        "away_def_epa_per_play_r8": -0.15,
-        "home_qb_epa_per_att_r8": 0.26,
-        "away_qb_epa_per_att_r8": 0.11,
+        "away_def_epa_per_play_r8": -0.12,
+        "home_qb_epa_per_att_r8": 0.29,
+        "away_qb_epa_per_att_r8": 0.07,
         "home_qb_start_share": 0.88,
         "away_qb_start_share": 1.0,
         "rest_diff": -3.0,
         "h2h_avg_margin": 1.15,
         "h2h_n_games": 7.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_14_NO_CAR",
@@ -1333,26 +563,26 @@
       "home_team": "CAR",
       "away_team": "NO",
       "predicted_home_score": 27,
-      "predicted_away_score": 19,
-      "predicted_total": 46,
-      "predicted_spread": 8,
+      "predicted_away_score": 20,
+      "predicted_total": 47,
+      "predicted_spread": 7,
       "range_home": [
-        25,
-        36
+        24,
+        35
       ],
       "range_away": [
-        19,
-        21
+        20,
+        24
       ],
-      "confidence_score": 0.8539,
+      "confidence_score": 0.84,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.7799,
+        "model_agreement": 0.7546,
         "feature_completeness": 1.0,
         "h2h_data_quality": 0.8333
       },
-      "book_spread": 6.5,
-      "book_total": 44.5,
+      "book_spread": 5.5,
+      "book_total": 45.5,
       "spread_edge": 1.5,
       "total_edge": 1.5,
       "spread_lean": "NONE",
@@ -1362,22 +592,22 @@
       "is_international": 0,
       "is_division_game": 1,
       "top_features": {
-        "elo_gap": 163.98,
-        "elo_vs_spread": 0.06,
-        "home_off_epa_per_play_r8": 0.04,
+        "elo_gap": 159.02,
+        "elo_vs_spread": 0.86,
+        "home_off_epa_per_play_r8": 0.02,
         "away_off_epa_per_play_r8": -0.09,
         "home_def_epa_per_play_r8": 0.02,
-        "away_def_epa_per_play_r8": 0.0,
-        "home_qb_epa_per_att_r8": 0.01,
-        "away_qb_epa_per_att_r8": -0.04,
+        "away_def_epa_per_play_r8": -0.03,
+        "home_qb_epa_per_att_r8": -0.04,
+        "away_qb_epa_per_att_r8": -0.05,
         "home_qb_start_share": 1.0,
-        "away_qb_start_share": 0.0,
+        "away_qb_start_share": 0.12,
         "rest_diff": 0.0,
         "h2h_avg_margin": -6.83,
         "h2h_n_games": 7.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_14_NYG_SEA",
@@ -1392,24 +622,24 @@
       "predicted_total": 43,
       "predicted_spread": 9,
       "range_home": [
-        24,
-        29
+        26,
+        36
       ],
       "range_away": [
-        12,
-        22
+        15,
+        20
       ],
-      "confidence_score": 0.8297,
+      "confidence_score": 0.8111,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.7623,
+        "model_agreement": 0.7286,
         "feature_completeness": 1.0,
         "h2h_data_quality": 0.7361
       },
       "book_spread": 7.0,
-      "book_total": 41.5,
+      "book_total": 40.5,
       "spread_edge": 2.0,
-      "total_edge": 1.5,
+      "total_edge": 2.5,
       "spread_lean": "NONE",
       "total_lean": "NONE",
       "is_dome": 0,
@@ -1417,22 +647,22 @@
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": 159.99,
-        "elo_vs_spread": -0.6,
-        "home_off_epa_per_play_r8": -0.05,
-        "away_off_epa_per_play_r8": 0.01,
-        "home_def_epa_per_play_r8": -0.07,
-        "away_def_epa_per_play_r8": -0.05,
-        "home_qb_epa_per_att_r8": 0.0,
-        "away_qb_epa_per_att_r8": 0.02,
-        "home_qb_start_share": 0.5,
-        "away_qb_start_share": 0.62,
+        "elo_gap": 194.39,
+        "elo_vs_spread": 0.78,
+        "home_off_epa_per_play_r8": -0.02,
+        "away_off_epa_per_play_r8": 0.03,
+        "home_def_epa_per_play_r8": -0.08,
+        "away_def_epa_per_play_r8": 0.01,
+        "home_qb_epa_per_att_r8": 0.08,
+        "away_qb_epa_per_att_r8": 0.03,
+        "home_qb_start_share": 0.62,
+        "away_qb_start_share": 0.75,
         "rest_diff": -1.0,
         "h2h_avg_margin": 4.62,
         "h2h_n_games": 4.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_14_TB_BAL",
@@ -1442,29 +672,29 @@
       "game_date": "2026-12-13",
       "home_team": "BAL",
       "away_team": "TB",
-      "predicted_home_score": 23,
+      "predicted_home_score": 24,
       "predicted_away_score": 21,
-      "predicted_total": 44,
-      "predicted_spread": 2,
+      "predicted_total": 45,
+      "predicted_spread": 3,
       "range_home": [
         20,
-        24
+        25
       ],
       "range_away": [
-        15,
-        22
+        16,
+        21
       ],
-      "confidence_score": 0.8664,
+      "confidence_score": 0.8615,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.8508,
+        "model_agreement": 0.8419,
         "feature_completeness": 1.0,
         "h2h_data_quality": 0.6562
       },
-      "book_spread": 1.5,
+      "book_spread": 2.5,
       "book_total": 43.5,
       "spread_edge": 0.5,
-      "total_edge": 0.5,
+      "total_edge": 1.5,
       "spread_lean": "NONE",
       "total_lean": "NONE",
       "is_dome": 0,
@@ -1472,22 +702,22 @@
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": -55.22,
-        "elo_vs_spread": -3.71,
+        "elo_gap": -80.17,
+        "elo_vs_spread": -5.71,
         "home_off_epa_per_play_r8": -0.09,
-        "away_off_epa_per_play_r8": -0.03,
+        "away_off_epa_per_play_r8": -0.01,
         "home_def_epa_per_play_r8": 0.03,
-        "away_def_epa_per_play_r8": -0.05,
+        "away_def_epa_per_play_r8": -0.06,
         "home_qb_epa_per_att_r8": -0.08,
-        "away_qb_epa_per_att_r8": -0.24,
+        "away_qb_epa_per_att_r8": -0.18,
         "home_qb_start_share": 0.25,
-        "away_qb_start_share": 0.62,
+        "away_qb_start_share": 0.75,
         "rest_diff": 7.0,
         "h2h_avg_margin": 7.29,
         "h2h_n_games": 3.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_14_TEN_DET",
@@ -1497,52 +727,52 @@
       "game_date": "2026-12-13",
       "home_team": "DET",
       "away_team": "TEN",
-      "predicted_home_score": 37,
-      "predicted_away_score": 21,
+      "predicted_home_score": 34,
+      "predicted_away_score": 24,
       "predicted_total": 58,
-      "predicted_spread": 16,
+      "predicted_spread": 10,
       "range_home": [
-        31,
-        38
+        29,
+        36
       ],
       "range_away": [
         19,
         25
       ],
-      "confidence_score": 0.8282,
+      "confidence_score": 0.8152,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.8144,
+        "model_agreement": 0.7909,
         "feature_completeness": 1.0,
         "h2h_data_quality": 0.5347
       },
-      "book_spread": 12.5,
-      "book_total": 55.5,
-      "spread_edge": 3.5,
-      "total_edge": 2.5,
-      "spread_lean": "HOME",
-      "total_lean": "NONE",
+      "book_spread": 7.5,
+      "book_total": 54.5,
+      "spread_edge": 2.5,
+      "total_edge": 3.5,
+      "spread_lean": "NONE",
+      "total_lean": "OVER",
       "is_dome": 1,
       "is_primetime": 0,
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": 471.21,
-        "elo_vs_spread": 6.35,
-        "home_off_epa_per_play_r8": 0.12,
-        "away_off_epa_per_play_r8": -0.06,
-        "home_def_epa_per_play_r8": 0.01,
-        "away_def_epa_per_play_r8": 0.15,
-        "home_qb_epa_per_att_r8": 0.16,
-        "away_qb_epa_per_att_r8": -0.04,
+        "elo_gap": 421.95,
+        "elo_vs_spread": 9.38,
+        "home_off_epa_per_play_r8": 0.1,
+        "away_off_epa_per_play_r8": -0.03,
+        "home_def_epa_per_play_r8": -0.05,
+        "away_def_epa_per_play_r8": 0.14,
+        "home_qb_epa_per_att_r8": 0.17,
+        "away_qb_epa_per_att_r8": 0.01,
         "home_qb_start_share": 1.0,
         "away_qb_start_share": 1.0,
         "rest_diff": 0.0,
         "h2h_avg_margin": 5.63,
         "h2h_n_games": 3.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_14_PIT_JAX",
@@ -1552,52 +782,52 @@
       "game_date": "2026-12-14",
       "home_team": "JAX",
       "away_team": "PIT",
-      "predicted_home_score": 27,
-      "predicted_away_score": 17,
-      "predicted_total": 44,
-      "predicted_spread": 10,
+      "predicted_home_score": 24,
+      "predicted_away_score": 16,
+      "predicted_total": 40,
+      "predicted_spread": 8,
       "range_home": [
-        26,
-        34
+        21,
+        25
       ],
       "range_away": [
-        13,
-        24
+        7,
+        20
       ],
-      "confidence_score": 0.7069,
+      "confidence_score": 0.7225,
       "confidence_label": "MEDIUM",
       "confidence_breakdown": {
-        "model_agreement": 0.6853,
+        "model_agreement": 0.7137,
         "feature_completeness": 1.0,
         "h2h_data_quality": 0.2
       },
-      "book_spread": 7.0,
-      "book_total": 42.5,
-      "spread_edge": 3.0,
-      "total_edge": 1.5,
-      "spread_lean": "HOME",
+      "book_spread": 6.5,
+      "book_total": 39.5,
+      "spread_edge": 1.5,
+      "total_edge": 0.5,
+      "spread_lean": "NONE",
       "total_lean": "NONE",
       "is_dome": 0,
       "is_primetime": 1,
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": 54.8,
-        "elo_vs_spread": -4.81,
-        "home_off_epa_per_play_r8": 0.11,
+        "elo_gap": -11.89,
+        "elo_vs_spread": -6.98,
+        "home_off_epa_per_play_r8": 0.06,
         "away_off_epa_per_play_r8": 0.01,
         "home_def_epa_per_play_r8": -0.1,
-        "away_def_epa_per_play_r8": -0.06,
-        "home_qb_epa_per_att_r8": 0.25,
-        "away_qb_epa_per_att_r8": 0.03,
+        "away_def_epa_per_play_r8": -0.07,
+        "home_qb_epa_per_att_r8": 0.15,
+        "away_qb_epa_per_att_r8": 0.06,
         "home_qb_start_share": 1.0,
-        "away_qb_start_share": 0.12,
+        "away_qb_start_share": 0.25,
         "rest_diff": 0.0,
         "h2h_avg_margin": 0.0,
         "h2h_n_games": 2.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_15_SF_LAC",
@@ -1607,29 +837,29 @@
       "game_date": "2026-12-17",
       "home_team": "LAC",
       "away_team": "SF",
-      "predicted_home_score": 21,
-      "predicted_away_score": 25,
-      "predicted_total": 46,
-      "predicted_spread": -4,
+      "predicted_home_score": 17,
+      "predicted_away_score": 31,
+      "predicted_total": 48,
+      "predicted_spread": -14,
       "range_home": [
-        17,
-        23
+        16,
+        21
       ],
       "range_away": [
-        21,
-        28
+        27,
+        35
       ],
-      "confidence_score": 0.7506,
+      "confidence_score": 0.7637,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.7721,
-        "feature_completeness": 0.9863,
+        "model_agreement": 0.7886,
+        "feature_completeness": 1.0,
         "h2h_data_quality": 0.2
       },
-      "book_spread": null,
-      "book_total": null,
-      "spread_edge": null,
-      "total_edge": null,
+      "book_spread": -13.5,
+      "book_total": 46.5,
+      "spread_edge": -0.5,
+      "total_edge": 1.5,
       "spread_lean": "NONE",
       "total_lean": "NONE",
       "is_dome": 1,
@@ -1637,21 +867,22 @@
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": -548.59,
+        "elo_gap": -586.48,
+        "elo_vs_spread": -9.96,
         "home_off_epa_per_play_r8": -0.15,
-        "away_off_epa_per_play_r8": 0.14,
-        "home_def_epa_per_play_r8": 0.04,
+        "away_off_epa_per_play_r8": 0.16,
+        "home_def_epa_per_play_r8": 0.06,
         "away_def_epa_per_play_r8": -0.06,
-        "home_qb_epa_per_att_r8": -0.22,
-        "away_qb_epa_per_att_r8": 0.26,
-        "home_qb_start_share": 0.12,
+        "home_qb_epa_per_att_r8": -0.19,
+        "away_qb_epa_per_att_r8": 0.29,
+        "home_qb_start_share": 0.88,
         "away_qb_start_share": 0.88,
         "rest_diff": 0.0,
         "h2h_avg_margin": 0.0,
         "h2h_n_games": 2.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_15_CHI_BUF",
@@ -1661,29 +892,29 @@
       "game_date": "2026-12-19",
       "home_team": "BUF",
       "away_team": "CHI",
-      "predicted_home_score": 26,
-      "predicted_away_score": 19,
-      "predicted_total": 45,
-      "predicted_spread": 7,
+      "predicted_home_score": 28,
+      "predicted_away_score": 26,
+      "predicted_total": 54,
+      "predicted_spread": 2,
       "range_home": [
-        20,
-        28
+        23,
+        33
       ],
       "range_away": [
-        9,
-        24
+        21,
+        26
       ],
-      "confidence_score": 0.653,
-      "confidence_label": "MEDIUM",
+      "confidence_score": 0.7729,
+      "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.5948,
-        "feature_completeness": 0.9863,
+        "model_agreement": 0.8053,
+        "feature_completeness": 1.0,
         "h2h_data_quality": 0.2
       },
-      "book_spread": null,
-      "book_total": null,
-      "spread_edge": null,
-      "total_edge": null,
+      "book_spread": 1.5,
+      "book_total": 51.5,
+      "spread_edge": 0.5,
+      "total_edge": 2.5,
       "spread_lean": "NONE",
       "total_lean": "NONE",
       "is_dome": 0,
@@ -1691,21 +922,22 @@
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": 48.31,
+        "elo_gap": -28.87,
+        "elo_vs_spread": -2.65,
         "home_off_epa_per_play_r8": 0.08,
         "away_off_epa_per_play_r8": -0.02,
-        "home_def_epa_per_play_r8": -0.11,
-        "away_def_epa_per_play_r8": -0.03,
-        "home_qb_epa_per_att_r8": 0.06,
-        "away_qb_epa_per_att_r8": 0.06,
+        "home_def_epa_per_play_r8": -0.12,
+        "away_def_epa_per_play_r8": -0.05,
+        "home_qb_epa_per_att_r8": 0.05,
+        "away_qb_epa_per_att_r8": 0.05,
         "home_qb_start_share": 1.0,
-        "away_qb_start_share": 0.75,
+        "away_qb_start_share": 0.88,
         "rest_diff": 0.0,
         "h2h_avg_margin": 0.0,
         "h2h_n_games": 2.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_15_SEA_PHI",
@@ -1715,29 +947,29 @@
       "game_date": "2026-12-19",
       "home_team": "PHI",
       "away_team": "SEA",
-      "predicted_home_score": 21,
-      "predicted_away_score": 21,
-      "predicted_total": 42,
-      "predicted_spread": 0,
+      "predicted_home_score": 16,
+      "predicted_away_score": 24,
+      "predicted_total": 40,
+      "predicted_spread": -8,
       "range_home": [
-        18,
-        21
+        12,
+        18
       ],
       "range_away": [
-        17,
+        21,
         25
       ],
-      "confidence_score": 0.7604,
+      "confidence_score": 0.7881,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.7901,
-        "feature_completeness": 0.9863,
+        "model_agreement": 0.8329,
+        "feature_completeness": 1.0,
         "h2h_data_quality": 0.2
       },
-      "book_spread": null,
-      "book_total": null,
-      "spread_edge": null,
-      "total_edge": null,
+      "book_spread": -7.5,
+      "book_total": 39.5,
+      "spread_edge": -0.5,
+      "total_edge": 0.5,
       "spread_lean": "NONE",
       "total_lean": "NONE",
       "is_dome": 0,
@@ -1745,21 +977,22 @@
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": -357.91,
-        "home_off_epa_per_play_r8": -0.12,
-        "away_off_epa_per_play_r8": -0.05,
+        "elo_gap": -395.94,
+        "elo_vs_spread": -8.34,
+        "home_off_epa_per_play_r8": -0.08,
+        "away_off_epa_per_play_r8": -0.02,
         "home_def_epa_per_play_r8": 0.05,
-        "away_def_epa_per_play_r8": -0.07,
-        "home_qb_epa_per_att_r8": -0.14,
-        "away_qb_epa_per_att_r8": 0.0,
-        "home_qb_start_share": 0.38,
-        "away_qb_start_share": 0.5,
+        "away_def_epa_per_play_r8": -0.08,
+        "home_qb_epa_per_att_r8": -0.12,
+        "away_qb_epa_per_att_r8": 0.08,
+        "home_qb_start_share": 0.5,
+        "away_qb_start_share": 0.62,
         "rest_diff": 0.0,
         "h2h_avg_margin": 0.0,
         "h2h_n_games": 2.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_15_ATL_WAS",
@@ -1770,28 +1003,28 @@
       "home_team": "WAS",
       "away_team": "ATL",
       "predicted_home_score": 25,
-      "predicted_away_score": 21,
-      "predicted_total": 46,
-      "predicted_spread": 4,
+      "predicted_away_score": 18,
+      "predicted_total": 43,
+      "predicted_spread": 7,
       "range_home": [
-        19,
-        29
+        22,
+        30
       ],
       "range_away": [
-        17,
-        23
+        12,
+        21
       ],
-      "confidence_score": 0.8035,
+      "confidence_score": 0.7959,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.7439,
-        "feature_completeness": 0.9863,
+        "model_agreement": 0.7227,
+        "feature_completeness": 1.0,
         "h2h_data_quality": 0.6563
       },
-      "book_spread": null,
-      "book_total": null,
-      "spread_edge": null,
-      "total_edge": null,
+      "book_spread": 5.5,
+      "book_total": 42.5,
+      "spread_edge": 1.5,
+      "total_edge": 0.5,
       "spread_lean": "NONE",
       "total_lean": "NONE",
       "is_dome": 0,
@@ -1799,21 +1032,22 @@
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": 111.61,
-        "home_off_epa_per_play_r8": -0.03,
-        "away_off_epa_per_play_r8": -0.06,
-        "home_def_epa_per_play_r8": -0.01,
+        "elo_gap": 62.34,
+        "elo_vs_spread": -3.01,
+        "home_off_epa_per_play_r8": -0.0,
+        "away_off_epa_per_play_r8": -0.13,
+        "home_def_epa_per_play_r8": 0.01,
         "away_def_epa_per_play_r8": 0.04,
-        "home_qb_epa_per_att_r8": -0.05,
-        "away_qb_epa_per_att_r8": -0.12,
-        "home_qb_start_share": 0.88,
+        "home_qb_epa_per_att_r8": -0.0,
+        "away_qb_epa_per_att_r8": -0.2,
+        "home_qb_start_share": 1.0,
         "away_qb_start_share": 1.0,
         "rest_diff": 0.0,
         "h2h_avg_margin": 1.95,
         "h2h_n_games": 5.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_15_BAL_PIT",
@@ -1823,29 +1057,29 @@
       "game_date": "2026-12-20",
       "home_team": "PIT",
       "away_team": "BAL",
-      "predicted_home_score": 22,
+      "predicted_home_score": 21,
       "predicted_away_score": 19,
-      "predicted_total": 41,
-      "predicted_spread": 3,
+      "predicted_total": 40,
+      "predicted_spread": 2,
       "range_home": [
-        12,
-        26
+        13,
+        23
       ],
       "range_away": [
-        12,
+        18,
         21
       ],
-      "confidence_score": 0.768,
+      "confidence_score": 0.8916,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.5932,
-        "feature_completeness": 0.9863,
+        "model_agreement": 0.8105,
+        "feature_completeness": 1.0,
         "h2h_data_quality": 0.9722
       },
-      "book_spread": null,
-      "book_total": null,
-      "spread_edge": null,
-      "total_edge": null,
+      "book_spread": 2.5,
+      "book_total": 40.5,
+      "spread_edge": -0.5,
+      "total_edge": -0.5,
       "spread_lean": "NONE",
       "total_lean": "NONE",
       "is_dome": 0,
@@ -1853,21 +1087,22 @@
       "is_international": 0,
       "is_division_game": 1,
       "top_features": {
-        "elo_gap": 263.62,
+        "elo_gap": 284.58,
+        "elo_vs_spread": 8.88,
         "home_off_epa_per_play_r8": 0.01,
         "away_off_epa_per_play_r8": -0.09,
-        "home_def_epa_per_play_r8": -0.06,
+        "home_def_epa_per_play_r8": -0.07,
         "away_def_epa_per_play_r8": 0.03,
-        "home_qb_epa_per_att_r8": 0.03,
+        "home_qb_epa_per_att_r8": 0.06,
         "away_qb_epa_per_att_r8": -0.08,
-        "home_qb_start_share": 0.12,
+        "home_qb_start_share": 0.25,
         "away_qb_start_share": 0.25,
         "rest_diff": -1.0,
         "h2h_avg_margin": -1.6,
         "h2h_n_games": 7.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_15_CIN_CAR",
@@ -1877,29 +1112,29 @@
       "game_date": "2026-12-20",
       "home_team": "CAR",
       "away_team": "CIN",
-      "predicted_home_score": 25,
-      "predicted_away_score": 23,
-      "predicted_total": 48,
-      "predicted_spread": 2,
+      "predicted_home_score": 24,
+      "predicted_away_score": 28,
+      "predicted_total": 52,
+      "predicted_spread": -4,
       "range_home": [
         19,
-        26
-      ],
-      "range_away": [
-        20,
         27
       ],
-      "confidence_score": 0.822,
+      "range_away": [
+        25,
+        31
+      ],
+      "confidence_score": 0.8155,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.7656,
-        "feature_completeness": 0.9863,
+        "model_agreement": 0.7465,
+        "feature_completeness": 1.0,
         "h2h_data_quality": 0.7
       },
-      "book_spread": null,
-      "book_total": null,
-      "spread_edge": null,
-      "total_edge": null,
+      "book_spread": -3.5,
+      "book_total": 50.5,
+      "spread_edge": -0.5,
+      "total_edge": 1.5,
       "spread_lean": "NONE",
       "total_lean": "NONE",
       "is_dome": 0,
@@ -1907,21 +1142,22 @@
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": -174.49,
-        "home_off_epa_per_play_r8": 0.04,
-        "away_off_epa_per_play_r8": 0.15,
+        "elo_gap": -124.5,
+        "elo_vs_spread": -1.48,
+        "home_off_epa_per_play_r8": 0.02,
+        "away_off_epa_per_play_r8": 0.13,
         "home_def_epa_per_play_r8": 0.02,
-        "away_def_epa_per_play_r8": 0.03,
-        "home_qb_epa_per_att_r8": 0.01,
-        "away_qb_epa_per_att_r8": 0.32,
+        "away_def_epa_per_play_r8": 0.02,
+        "home_qb_epa_per_att_r8": -0.04,
+        "away_qb_epa_per_att_r8": 0.29,
         "home_qb_start_share": 1.0,
         "away_qb_start_share": 1.0,
         "rest_diff": 0.0,
         "h2h_avg_margin": -7.94,
         "h2h_n_games": 3.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_15_CLE_NYG",
@@ -1931,29 +1167,29 @@
       "game_date": "2026-12-20",
       "home_team": "NYG",
       "away_team": "CLE",
-      "predicted_home_score": 26,
-      "predicted_away_score": 21,
-      "predicted_total": 47,
-      "predicted_spread": 5,
+      "predicted_home_score": 23,
+      "predicted_away_score": 19,
+      "predicted_total": 42,
+      "predicted_spread": 4,
       "range_home": [
-        20,
-        31
+        19,
+        26
       ],
       "range_away": [
-        19,
-        29
+        18,
+        28
       ],
-      "confidence_score": 0.7117,
-      "confidence_label": "MEDIUM",
+      "confidence_score": 0.7902,
+      "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.6168,
-        "feature_completeness": 0.9863,
+        "model_agreement": 0.7521,
+        "feature_completeness": 1.0,
         "h2h_data_quality": 0.5104
       },
-      "book_spread": null,
-      "book_total": null,
-      "spread_edge": null,
-      "total_edge": null,
+      "book_spread": 2.5,
+      "book_total": 40.5,
+      "spread_edge": 1.5,
+      "total_edge": 1.5,
       "spread_lean": "NONE",
       "total_lean": "NONE",
       "is_dome": 0,
@@ -1961,21 +1197,22 @@
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": 98.17,
-        "home_off_epa_per_play_r8": 0.01,
+        "elo_gap": 2.71,
+        "elo_vs_spread": -2.39,
+        "home_off_epa_per_play_r8": 0.03,
         "away_off_epa_per_play_r8": -0.05,
-        "home_def_epa_per_play_r8": -0.05,
-        "away_def_epa_per_play_r8": -0.03,
-        "home_qb_epa_per_att_r8": 0.02,
+        "home_def_epa_per_play_r8": 0.01,
+        "away_def_epa_per_play_r8": -0.06,
+        "home_qb_epa_per_att_r8": 0.03,
         "away_qb_epa_per_att_r8": -0.01,
-        "home_qb_start_share": 0.62,
-        "away_qb_start_share": 0.12,
+        "home_qb_start_share": 0.75,
+        "away_qb_start_share": 0.25,
         "rest_diff": 0.0,
         "h2h_avg_margin": 1.21,
         "h2h_n_games": 3.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_15_DAL_LA",
@@ -1985,29 +1222,29 @@
       "game_date": "2026-12-20",
       "home_team": "LA",
       "away_team": "DAL",
-      "predicted_home_score": 26,
-      "predicted_away_score": 22,
-      "predicted_total": 48,
-      "predicted_spread": 4,
+      "predicted_home_score": 30,
+      "predicted_away_score": 23,
+      "predicted_total": 53,
+      "predicted_spread": 7,
       "range_home": [
-        17,
-        30
+        24,
+        31
       ],
       "range_away": [
-        18,
-        25
+        20,
+        28
       ],
-      "confidence_score": 0.7646,
+      "confidence_score": 0.8079,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.6781,
-        "feature_completeness": 0.9555,
+        "model_agreement": 0.7493,
+        "feature_completeness": 0.9692,
         "h2h_data_quality": 0.7
       },
-      "book_spread": null,
-      "book_total": null,
-      "spread_edge": null,
-      "total_edge": null,
+      "book_spread": 6.5,
+      "book_total": 51.5,
+      "spread_edge": 0.5,
+      "total_edge": 1.5,
       "spread_lean": "NONE",
       "total_lean": "NONE",
       "is_dome": 1,
@@ -2015,21 +1252,22 @@
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": 256.55,
-        "home_off_epa_per_play_r8": 0.06,
-        "away_off_epa_per_play_r8": 0.12,
-        "home_def_epa_per_play_r8": -0.15,
-        "away_def_epa_per_play_r8": 0.08,
-        "home_qb_epa_per_att_r8": 0.11,
-        "away_qb_epa_per_att_r8": 0.21,
+        "elo_gap": 226.6,
+        "elo_vs_spread": 2.56,
+        "home_off_epa_per_play_r8": 0.05,
+        "away_off_epa_per_play_r8": 0.11,
+        "home_def_epa_per_play_r8": -0.12,
+        "away_def_epa_per_play_r8": 0.09,
+        "home_qb_epa_per_att_r8": 0.07,
+        "away_qb_epa_per_att_r8": 0.19,
         "home_qb_start_share": 1.0,
         "away_qb_start_share": 1.0,
         "rest_diff": -6.0,
         "h2h_avg_margin": -11.96,
         "h2h_n_games": 3.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_15_DEN_LV",
@@ -2039,29 +1277,29 @@
       "game_date": "2026-12-20",
       "home_team": "LV",
       "away_team": "DEN",
-      "predicted_home_score": 22,
-      "predicted_away_score": 21,
-      "predicted_total": 43,
-      "predicted_spread": 1,
+      "predicted_home_score": 20,
+      "predicted_away_score": 24,
+      "predicted_total": 44,
+      "predicted_spread": -4,
       "range_home": [
-        15,
-        27
+        14,
+        23
       ],
       "range_away": [
-        13,
-        26
+        19,
+        25
       ],
-      "confidence_score": 0.7612,
+      "confidence_score": 0.8558,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.5733,
-        "feature_completeness": 0.9863,
+        "model_agreement": 0.7377,
+        "feature_completeness": 1.0,
         "h2h_data_quality": 1.0
       },
-      "book_spread": null,
-      "book_total": null,
-      "spread_edge": null,
-      "total_edge": null,
+      "book_spread": -3.5,
+      "book_total": 43.5,
+      "spread_edge": -0.5,
+      "total_edge": 0.5,
       "spread_lean": "NONE",
       "total_lean": "NONE",
       "is_dome": 1,
@@ -2069,21 +1307,22 @@
       "is_international": 0,
       "is_division_game": 1,
       "top_features": {
-        "elo_gap": -234.81,
+        "elo_gap": -243.59,
+        "elo_vs_spread": -6.24,
         "home_off_epa_per_play_r8": -0.04,
-        "away_off_epa_per_play_r8": -0.02,
+        "away_off_epa_per_play_r8": 0.0,
         "home_def_epa_per_play_r8": 0.15,
-        "away_def_epa_per_play_r8": -0.03,
+        "away_def_epa_per_play_r8": -0.06,
         "home_qb_epa_per_att_r8": 0.09,
-        "away_qb_epa_per_att_r8": -0.02,
+        "away_qb_epa_per_att_r8": 0.04,
         "home_qb_start_share": 0.38,
         "away_qb_start_share": 1.0,
         "rest_diff": 0.0,
         "h2h_avg_margin": -6.61,
         "h2h_n_games": 7.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_15_DET_MIN",
@@ -2093,29 +1332,29 @@
       "game_date": "2026-12-20",
       "home_team": "MIN",
       "away_team": "DET",
-      "predicted_home_score": 24,
-      "predicted_away_score": 23,
-      "predicted_total": 47,
-      "predicted_spread": 1,
+      "predicted_home_score": 26,
+      "predicted_away_score": 22,
+      "predicted_total": 48,
+      "predicted_spread": 4,
       "range_home": [
-        18,
-        27
+        21,
+        31
       ],
       "range_away": [
-        13,
-        26
+        16,
+        24
       ],
-      "confidence_score": 0.7713,
+      "confidence_score": 0.8183,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.6182,
-        "feature_completeness": 0.9863,
+        "model_agreement": 0.6962,
+        "feature_completeness": 1.0,
         "h2h_data_quality": 0.9028
       },
-      "book_spread": null,
-      "book_total": null,
-      "spread_edge": null,
-      "total_edge": null,
+      "book_spread": 2.5,
+      "book_total": 45.5,
+      "spread_edge": 1.5,
+      "total_edge": 2.5,
       "spread_lean": "NONE",
       "total_lean": "NONE",
       "is_dome": 1,
@@ -2123,21 +1362,22 @@
       "is_international": 0,
       "is_division_game": 1,
       "top_features": {
-        "elo_gap": -22.61,
-        "home_off_epa_per_play_r8": -0.11,
-        "away_off_epa_per_play_r8": 0.12,
-        "home_def_epa_per_play_r8": -0.06,
-        "away_def_epa_per_play_r8": 0.01,
-        "home_qb_epa_per_att_r8": -0.06,
-        "away_qb_epa_per_att_r8": 0.16,
-        "home_qb_start_share": 0.38,
+        "elo_gap": -0.23,
+        "elo_vs_spread": -2.51,
+        "home_off_epa_per_play_r8": -0.08,
+        "away_off_epa_per_play_r8": 0.1,
+        "home_def_epa_per_play_r8": -0.03,
+        "away_def_epa_per_play_r8": -0.05,
+        "home_qb_epa_per_att_r8": -0.03,
+        "away_qb_epa_per_att_r8": 0.17,
+        "home_qb_start_share": 0.5,
         "away_qb_start_share": 1.0,
         "rest_diff": 3.0,
         "h2h_avg_margin": -2.49,
         "h2h_n_games": 7.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_15_IND_TEN",
@@ -2147,29 +1387,29 @@
       "game_date": "2026-12-20",
       "home_team": "TEN",
       "away_team": "IND",
-      "predicted_home_score": 24,
-      "predicted_away_score": 18,
-      "predicted_total": 42,
-      "predicted_spread": 6,
+      "predicted_home_score": 25,
+      "predicted_away_score": 22,
+      "predicted_total": 47,
+      "predicted_spread": 3,
       "range_home": [
-        18,
-        27
+        21,
+        28
       ],
       "range_away": [
-        12,
-        20
+        9,
+        23
       ],
-      "confidence_score": 0.7856,
+      "confidence_score": 0.7859,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.7011,
-        "feature_completeness": 0.9863,
+        "model_agreement": 0.6941,
+        "feature_completeness": 1.0,
         "h2h_data_quality": 0.6944
       },
-      "book_spread": null,
-      "book_total": null,
-      "spread_edge": null,
-      "total_edge": null,
+      "book_spread": 2.5,
+      "book_total": 46.5,
+      "spread_edge": 0.5,
+      "total_edge": 0.5,
       "spread_lean": "NONE",
       "total_lean": "NONE",
       "is_dome": 0,
@@ -2177,12 +1417,13 @@
       "is_international": 0,
       "is_division_game": 1,
       "top_features": {
-        "elo_gap": -88.7,
-        "home_off_epa_per_play_r8": -0.06,
+        "elo_gap": -29.3,
+        "elo_vs_spread": -3.67,
+        "home_off_epa_per_play_r8": -0.03,
         "away_off_epa_per_play_r8": -0.15,
-        "home_def_epa_per_play_r8": 0.15,
+        "home_def_epa_per_play_r8": 0.14,
         "away_def_epa_per_play_r8": 0.02,
-        "home_qb_epa_per_att_r8": -0.04,
+        "home_qb_epa_per_att_r8": 0.01,
         "away_qb_epa_per_att_r8": -0.23,
         "home_qb_start_share": 1.0,
         "away_qb_start_share": 0.12,
@@ -2190,8 +1431,8 @@
         "h2h_avg_margin": -6.13,
         "h2h_n_games": 7.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_15_JAX_HOU",
@@ -2201,29 +1442,29 @@
       "game_date": "2026-12-20",
       "home_team": "HOU",
       "away_team": "JAX",
-      "predicted_home_score": 24,
+      "predicted_home_score": 23,
       "predicted_away_score": 25,
-      "predicted_total": 49,
-      "predicted_spread": -1,
+      "predicted_total": 48,
+      "predicted_spread": -2,
       "range_home": [
-        19,
+        16,
         24
       ],
       "range_away": [
         20,
         26
       ],
-      "confidence_score": 0.8998,
+      "confidence_score": 0.8797,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.8253,
-        "feature_completeness": 0.9863,
+        "model_agreement": 0.7813,
+        "feature_completeness": 1.0,
         "h2h_data_quality": 1.0
       },
-      "book_spread": null,
-      "book_total": null,
-      "spread_edge": null,
-      "total_edge": null,
+      "book_spread": -1.5,
+      "book_total": 47.5,
+      "spread_edge": -0.5,
+      "total_edge": 0.5,
       "spread_lean": "NONE",
       "total_lean": "NONE",
       "is_dome": 1,
@@ -2231,21 +1472,22 @@
       "is_international": 0,
       "is_division_game": 1,
       "top_features": {
-        "elo_gap": -144.0,
-        "home_off_epa_per_play_r8": 0.08,
-        "away_off_epa_per_play_r8": 0.11,
-        "home_def_epa_per_play_r8": -0.03,
+        "elo_gap": -119.24,
+        "elo_vs_spread": -3.27,
+        "home_off_epa_per_play_r8": 0.06,
+        "away_off_epa_per_play_r8": 0.06,
+        "home_def_epa_per_play_r8": -0.04,
         "away_def_epa_per_play_r8": -0.1,
-        "home_qb_epa_per_att_r8": 0.22,
-        "away_qb_epa_per_att_r8": 0.25,
+        "home_qb_epa_per_att_r8": 0.18,
+        "away_qb_epa_per_att_r8": 0.15,
         "home_qb_start_share": 1.0,
         "away_qb_start_share": 1.0,
         "rest_diff": 1.0,
         "h2h_avg_margin": 3.14,
         "h2h_n_games": 7.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_15_MIA_GB",
@@ -2255,29 +1497,29 @@
       "game_date": "2026-12-20",
       "home_team": "GB",
       "away_team": "MIA",
-      "predicted_home_score": 24,
-      "predicted_away_score": 19,
-      "predicted_total": 43,
-      "predicted_spread": 5,
+      "predicted_home_score": 31,
+      "predicted_away_score": 14,
+      "predicted_total": 45,
+      "predicted_spread": 17,
       "range_home": [
-        20,
-        29
+        26,
+        34
       ],
       "range_away": [
-        17,
-        22
+        12,
+        16
       ],
-      "confidence_score": 0.7741,
+      "confidence_score": 0.8201,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.7336,
-        "feature_completeness": 0.9863,
+        "model_agreement": 0.8097,
+        "feature_completeness": 1.0,
         "h2h_data_quality": 0.4983
       },
-      "book_spread": null,
-      "book_total": null,
-      "spread_edge": null,
-      "total_edge": null,
+      "book_spread": 14.5,
+      "book_total": 43.5,
+      "spread_edge": 2.5,
+      "total_edge": 1.5,
       "spread_lean": "NONE",
       "total_lean": "NONE",
       "is_dome": 0,
@@ -2285,21 +1527,22 @@
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": 294.79,
-        "home_off_epa_per_play_r8": 0.01,
-        "away_off_epa_per_play_r8": -0.11,
+        "elo_gap": 331.14,
+        "elo_vs_spread": -1.25,
+        "home_off_epa_per_play_r8": 0.02,
+        "away_off_epa_per_play_r8": -0.1,
         "home_def_epa_per_play_r8": -0.07,
-        "away_def_epa_per_play_r8": -0.0,
-        "home_qb_epa_per_att_r8": 0.18,
-        "away_qb_epa_per_att_r8": -0.22,
+        "away_def_epa_per_play_r8": 0.04,
+        "home_qb_epa_per_att_r8": 0.19,
+        "away_qb_epa_per_att_r8": -0.17,
         "home_qb_start_share": 1.0,
-        "away_qb_start_share": 0.38,
+        "away_qb_start_share": 0.5,
         "rest_diff": 0.0,
         "h2h_avg_margin": 8.82,
         "h2h_n_games": 3.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_15_NO_TB",
@@ -2309,29 +1552,29 @@
       "game_date": "2026-12-20",
       "home_team": "TB",
       "away_team": "NO",
-      "predicted_home_score": 24,
-      "predicted_away_score": 20,
-      "predicted_total": 44,
-      "predicted_spread": 4,
+      "predicted_home_score": 25,
+      "predicted_away_score": 18,
+      "predicted_total": 43,
+      "predicted_spread": 7,
       "range_home": [
-        20,
+        21,
         32
       ],
       "range_away": [
         18,
-        23
+        20
       ],
-      "confidence_score": 0.8099,
+      "confidence_score": 0.8518,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.7072,
-        "feature_completeness": 0.9863,
+        "model_agreement": 0.7761,
+        "feature_completeness": 1.0,
         "h2h_data_quality": 0.8333
       },
-      "book_spread": null,
-      "book_total": null,
-      "spread_edge": null,
-      "total_edge": null,
+      "book_spread": 6.0,
+      "book_total": 42.5,
+      "spread_edge": 1.0,
+      "total_edge": 0.5,
       "spread_lean": "NONE",
       "total_lean": "NONE",
       "is_dome": 0,
@@ -2339,21 +1582,22 @@
       "is_international": 0,
       "is_division_game": 1,
       "top_features": {
-        "elo_gap": 66.4,
-        "home_off_epa_per_play_r8": -0.03,
+        "elo_gap": 118.91,
+        "elo_vs_spread": -1.24,
+        "home_off_epa_per_play_r8": -0.01,
         "away_off_epa_per_play_r8": -0.09,
-        "home_def_epa_per_play_r8": -0.05,
-        "away_def_epa_per_play_r8": 0.0,
-        "home_qb_epa_per_att_r8": -0.24,
-        "away_qb_epa_per_att_r8": -0.04,
-        "home_qb_start_share": 0.62,
-        "away_qb_start_share": 0.0,
+        "home_def_epa_per_play_r8": -0.06,
+        "away_def_epa_per_play_r8": -0.03,
+        "home_qb_epa_per_att_r8": -0.18,
+        "away_qb_epa_per_att_r8": -0.05,
+        "home_qb_start_share": 0.75,
+        "away_qb_start_share": 0.12,
         "rest_diff": 0.0,
         "h2h_avg_margin": 7.23,
         "h2h_n_games": 6.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_15_NYJ_ARI",
@@ -2363,29 +1607,29 @@
       "game_date": "2026-12-20",
       "home_team": "ARI",
       "away_team": "NYJ",
-      "predicted_home_score": 21,
-      "predicted_away_score": 22,
-      "predicted_total": 43,
-      "predicted_spread": -1,
+      "predicted_home_score": 22,
+      "predicted_away_score": 25,
+      "predicted_total": 47,
+      "predicted_spread": -3,
       "range_home": [
-        17,
-        23
-      ],
-      "range_away": [
-        16,
+        19,
         24
       ],
-      "confidence_score": 0.7841,
+      "range_away": [
+        22,
+        28
+      ],
+      "confidence_score": 0.8309,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.7585,
-        "feature_completeness": 0.9863,
+        "model_agreement": 0.836,
+        "feature_completeness": 1.0,
         "h2h_data_quality": 0.474
       },
-      "book_spread": null,
-      "book_total": null,
-      "spread_edge": null,
-      "total_edge": null,
+      "book_spread": -3.0,
+      "book_total": 45.5,
+      "spread_edge": 0.0,
+      "total_edge": 1.5,
       "spread_lean": "NONE",
       "total_lean": "NONE",
       "is_dome": 1,
@@ -2393,21 +1637,22 @@
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": -68.33,
+        "elo_gap": -51.75,
+        "elo_vs_spread": 0.93,
         "home_off_epa_per_play_r8": -0.12,
         "away_off_epa_per_play_r8": -0.01,
-        "home_def_epa_per_play_r8": 0.09,
+        "home_def_epa_per_play_r8": 0.06,
         "away_def_epa_per_play_r8": 0.06,
-        "home_qb_epa_per_att_r8": -0.28,
+        "home_qb_epa_per_att_r8": -0.16,
         "away_qb_epa_per_att_r8": 0.09,
-        "home_qb_start_share": 0.0,
+        "home_qb_start_share": 0.12,
         "away_qb_start_share": 1.0,
         "rest_diff": 7.0,
         "h2h_avg_margin": 15.81,
         "h2h_n_games": 3.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_15_NE_KC",
@@ -2417,29 +1662,29 @@
       "game_date": "2026-12-21",
       "home_team": "KC",
       "away_team": "NE",
-      "predicted_home_score": 24,
-      "predicted_away_score": 19,
-      "predicted_total": 43,
-      "predicted_spread": 5,
+      "predicted_home_score": 26,
+      "predicted_away_score": 16,
+      "predicted_total": 42,
+      "predicted_spread": 10,
       "range_home": [
-        15,
-        26
+        17,
+        27
       ],
       "range_away": [
-        12,
-        21
+        6,
+        18
       ],
-      "confidence_score": 0.6874,
+      "confidence_score": 0.665,
       "confidence_label": "MEDIUM",
       "confidence_breakdown": {
-        "model_agreement": 0.6572,
-        "feature_completeness": 0.9863,
+        "model_agreement": 0.6092,
+        "feature_completeness": 1.0,
         "h2h_data_quality": 0.2
       },
-      "book_spread": null,
-      "book_total": null,
-      "spread_edge": null,
-      "total_edge": null,
+      "book_spread": 9.5,
+      "book_total": 42.5,
+      "spread_edge": 0.5,
+      "total_edge": -0.5,
       "spread_lean": "NONE",
       "total_lean": "NONE",
       "is_dome": 0,
@@ -2447,21 +1692,22 @@
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": 76.18,
-        "home_off_epa_per_play_r8": 0.1,
-        "away_off_epa_per_play_r8": 0.07,
-        "home_def_epa_per_play_r8": -0.09,
+        "elo_gap": 96.13,
+        "elo_vs_spread": -5.65,
+        "home_off_epa_per_play_r8": 0.09,
+        "away_off_epa_per_play_r8": 0.06,
+        "home_def_epa_per_play_r8": -0.11,
         "away_def_epa_per_play_r8": 0.04,
-        "home_qb_epa_per_att_r8": 0.16,
-        "away_qb_epa_per_att_r8": 0.21,
+        "home_qb_epa_per_att_r8": 0.17,
+        "away_qb_epa_per_att_r8": 0.19,
         "home_qb_start_share": 1.0,
-        "away_qb_start_share": 0.0,
+        "away_qb_start_share": 0.12,
         "rest_diff": -3.0,
         "h2h_avg_margin": 0.0,
         "h2h_n_games": 2.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_16_HOU_PHI",
@@ -2471,22 +1717,22 @@
       "game_date": "2026-12-24",
       "home_team": "PHI",
       "away_team": "HOU",
-      "predicted_home_score": 21,
-      "predicted_away_score": 24,
-      "predicted_total": 45,
-      "predicted_spread": -3,
+      "predicted_home_score": 22,
+      "predicted_away_score": 21,
+      "predicted_total": 43,
+      "predicted_spread": 1,
       "range_home": [
-        16,
-        22
+        17,
+        23
       ],
       "range_away": [
-        22,
-        28
+        18,
+        26
       ],
-      "confidence_score": 0.7472,
+      "confidence_score": 0.7545,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.766,
+        "model_agreement": 0.7792,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.2
       },
@@ -2501,21 +1747,21 @@
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": -208.73,
-        "home_off_epa_per_play_r8": -0.12,
-        "away_off_epa_per_play_r8": 0.08,
+        "elo_gap": -204.34,
+        "home_off_epa_per_play_r8": -0.08,
+        "away_off_epa_per_play_r8": 0.06,
         "home_def_epa_per_play_r8": 0.05,
-        "away_def_epa_per_play_r8": -0.03,
-        "home_qb_epa_per_att_r8": -0.14,
-        "away_qb_epa_per_att_r8": 0.22,
-        "home_qb_start_share": 0.38,
+        "away_def_epa_per_play_r8": -0.04,
+        "home_qb_epa_per_att_r8": -0.12,
+        "away_qb_epa_per_att_r8": 0.18,
+        "home_qb_start_share": 0.5,
         "away_qb_start_share": 1.0,
         "rest_diff": 1.0,
         "h2h_avg_margin": 0.0,
         "h2h_n_games": 2.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_16_BUF_DEN",
@@ -2525,22 +1771,22 @@
       "game_date": "2026-12-25",
       "home_team": "DEN",
       "away_team": "BUF",
-      "predicted_home_score": 23,
-      "predicted_away_score": 24,
-      "predicted_total": 47,
-      "predicted_spread": -1,
+      "predicted_home_score": 26,
+      "predicted_away_score": 22,
+      "predicted_total": 48,
+      "predicted_spread": 4,
       "range_home": [
-        18,
-        28
+        20,
+        30
       ],
       "range_away": [
-        21,
+        20,
         28
       ],
-      "confidence_score": 0.815,
+      "confidence_score": 0.7927,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.7256,
+        "model_agreement": 0.6852,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.8
       },
@@ -2555,21 +1801,21 @@
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": -169.27,
-        "home_off_epa_per_play_r8": -0.02,
+        "elo_gap": -129.03,
+        "home_off_epa_per_play_r8": 0.0,
         "away_off_epa_per_play_r8": 0.08,
-        "home_def_epa_per_play_r8": -0.03,
-        "away_def_epa_per_play_r8": -0.11,
-        "home_qb_epa_per_att_r8": -0.02,
-        "away_qb_epa_per_att_r8": 0.06,
+        "home_def_epa_per_play_r8": -0.06,
+        "away_def_epa_per_play_r8": -0.12,
+        "home_qb_epa_per_att_r8": 0.04,
+        "away_qb_epa_per_att_r8": 0.05,
         "home_qb_start_share": 1.0,
         "away_qb_start_share": 1.0,
         "rest_diff": -1.0,
         "h2h_avg_margin": -10.7,
         "h2h_n_games": 4.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_16_GB_CHI",
@@ -2579,22 +1825,22 @@
       "game_date": "2026-12-25",
       "home_team": "CHI",
       "away_team": "GB",
-      "predicted_home_score": 26,
+      "predicted_home_score": 27,
       "predicted_away_score": 22,
-      "predicted_total": 48,
-      "predicted_spread": 4,
+      "predicted_total": 49,
+      "predicted_spread": 5,
       "range_home": [
-        20,
-        26
+        22,
+        28
       ],
       "range_away": [
-        21,
-        25
+        19,
+        26
       ],
-      "confidence_score": 0.8768,
+      "confidence_score": 0.8473,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.8289,
+        "model_agreement": 0.7752,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.8333
       },
@@ -2609,21 +1855,21 @@
       "is_international": 0,
       "is_division_game": 1,
       "top_features": {
-        "elo_gap": 246.17,
+        "elo_gap": 264.34,
         "home_off_epa_per_play_r8": -0.02,
-        "away_off_epa_per_play_r8": 0.01,
-        "home_def_epa_per_play_r8": -0.03,
+        "away_off_epa_per_play_r8": 0.02,
+        "home_def_epa_per_play_r8": -0.05,
         "away_def_epa_per_play_r8": -0.07,
-        "home_qb_epa_per_att_r8": 0.06,
-        "away_qb_epa_per_att_r8": 0.18,
-        "home_qb_start_share": 0.75,
+        "home_qb_epa_per_att_r8": 0.05,
+        "away_qb_epa_per_att_r8": 0.19,
+        "home_qb_start_share": 0.88,
         "away_qb_start_share": 1.0,
         "rest_diff": 1.0,
         "h2h_avg_margin": -4.9,
         "h2h_n_games": 8.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_16_LA_SEA",
@@ -2633,22 +1879,22 @@
       "game_date": "2026-12-25",
       "home_team": "SEA",
       "away_team": "LA",
-      "predicted_home_score": 23,
-      "predicted_away_score": 23,
+      "predicted_home_score": 25,
+      "predicted_away_score": 21,
       "predicted_total": 46,
-      "predicted_spread": 0,
+      "predicted_spread": 4,
       "range_home": [
-        14,
+        21,
         25
       ],
       "range_away": [
-        19,
-        28
+        17,
+        23
       ],
-      "confidence_score": 0.8061,
+      "confidence_score": 0.8952,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.6717,
+        "model_agreement": 0.8338,
         "feature_completeness": 0.9555,
         "h2h_data_quality": 1.0
       },
@@ -2663,21 +1909,21 @@
       "is_international": 0,
       "is_division_game": 1,
       "top_features": {
-        "elo_gap": 0.01,
-        "home_off_epa_per_play_r8": -0.05,
-        "away_off_epa_per_play_r8": 0.06,
-        "home_def_epa_per_play_r8": -0.07,
-        "away_def_epa_per_play_r8": -0.15,
-        "home_qb_epa_per_att_r8": 0.0,
-        "away_qb_epa_per_att_r8": 0.11,
-        "home_qb_start_share": 0.5,
+        "elo_gap": 72.87,
+        "home_off_epa_per_play_r8": -0.02,
+        "away_off_epa_per_play_r8": 0.05,
+        "home_def_epa_per_play_r8": -0.08,
+        "away_def_epa_per_play_r8": -0.12,
+        "home_qb_epa_per_att_r8": 0.08,
+        "away_qb_epa_per_att_r8": 0.07,
+        "home_qb_start_share": 0.62,
         "away_qb_start_share": 1.0,
         "rest_diff": 1.0,
         "h2h_avg_margin": -0.88,
         "h2h_n_games": 7.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_16_ARI_NO",
@@ -2687,22 +1933,22 @@
       "game_date": "2026-12-27",
       "home_team": "NO",
       "away_team": "ARI",
-      "predicted_home_score": 23,
-      "predicted_away_score": 18,
-      "predicted_total": 41,
+      "predicted_home_score": 24,
+      "predicted_away_score": 19,
+      "predicted_total": 43,
       "predicted_spread": 5,
       "range_home": [
-        20,
-        29
+        18,
+        26
       ],
       "range_away": [
-        15,
+        16,
         24
       ],
-      "confidence_score": 0.701,
+      "confidence_score": 0.7239,
       "confidence_label": "MEDIUM",
       "confidence_breakdown": {
-        "model_agreement": 0.682,
+        "model_agreement": 0.7236,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.2
       },
@@ -2717,21 +1963,21 @@
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": 72.13,
+        "elo_gap": 27.99,
         "home_off_epa_per_play_r8": -0.09,
         "away_off_epa_per_play_r8": -0.12,
-        "home_def_epa_per_play_r8": 0.0,
-        "away_def_epa_per_play_r8": 0.09,
-        "home_qb_epa_per_att_r8": -0.04,
-        "away_qb_epa_per_att_r8": -0.28,
-        "home_qb_start_share": 0.0,
-        "away_qb_start_share": 0.0,
+        "home_def_epa_per_play_r8": -0.03,
+        "away_def_epa_per_play_r8": 0.06,
+        "home_qb_epa_per_att_r8": -0.05,
+        "away_qb_epa_per_att_r8": -0.16,
+        "home_qb_start_share": 0.12,
+        "away_qb_start_share": 0.12,
         "rest_diff": 0.0,
         "h2h_avg_margin": 0.0,
         "h2h_n_games": 2.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_16_CAR_PIT",
@@ -2741,22 +1987,22 @@
       "game_date": "2026-12-27",
       "home_team": "PIT",
       "away_team": "CAR",
-      "predicted_home_score": 22,
-      "predicted_away_score": 21,
-      "predicted_total": 43,
+      "predicted_home_score": 23,
+      "predicted_away_score": 22,
+      "predicted_total": 45,
       "predicted_spread": 1,
       "range_home": [
-        14,
+        16,
         25
       ],
       "range_away": [
-        18,
-        26
+        20,
+        27
       ],
-      "confidence_score": 0.7019,
+      "confidence_score": 0.7283,
       "confidence_label": "MEDIUM",
       "confidence_breakdown": {
-        "model_agreement": 0.6837,
+        "model_agreement": 0.7317,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.2
       },
@@ -2771,21 +2017,21 @@
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": 110.82,
+        "elo_gap": 164.31,
         "home_off_epa_per_play_r8": 0.01,
-        "away_off_epa_per_play_r8": 0.04,
-        "home_def_epa_per_play_r8": -0.06,
+        "away_off_epa_per_play_r8": 0.02,
+        "home_def_epa_per_play_r8": -0.07,
         "away_def_epa_per_play_r8": 0.02,
-        "home_qb_epa_per_att_r8": 0.03,
-        "away_qb_epa_per_att_r8": 0.01,
-        "home_qb_start_share": 0.12,
+        "home_qb_epa_per_att_r8": 0.06,
+        "away_qb_epa_per_att_r8": -0.04,
+        "home_qb_start_share": 0.25,
         "away_qb_start_share": 1.0,
         "rest_diff": 0.0,
         "h2h_avg_margin": 0.0,
         "h2h_n_games": 2.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_16_CIN_IND",
@@ -2800,17 +2046,17 @@
       "predicted_total": 45,
       "predicted_spread": -5,
       "range_home": [
-        17,
-        22
+        18,
+        23
       ],
       "range_away": [
         18,
-        30
+        26
       ],
-      "confidence_score": 0.7213,
-      "confidence_label": "MEDIUM",
+      "confidence_score": 0.7582,
+      "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.7189,
+        "model_agreement": 0.7861,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.2
       },
@@ -2825,21 +2071,21 @@
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": -401.33,
+        "elo_gap": -318.82,
         "home_off_epa_per_play_r8": -0.15,
-        "away_off_epa_per_play_r8": 0.15,
+        "away_off_epa_per_play_r8": 0.13,
         "home_def_epa_per_play_r8": 0.02,
-        "away_def_epa_per_play_r8": 0.03,
+        "away_def_epa_per_play_r8": 0.02,
         "home_qb_epa_per_att_r8": -0.23,
-        "away_qb_epa_per_att_r8": 0.32,
+        "away_qb_epa_per_att_r8": 0.29,
         "home_qb_start_share": 0.12,
         "away_qb_start_share": 1.0,
         "rest_diff": 0.0,
         "h2h_avg_margin": 0.0,
         "h2h_n_games": 2.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_16_CLE_BAL",
@@ -2849,22 +2095,22 @@
       "game_date": "2026-12-27",
       "home_team": "BAL",
       "away_team": "CLE",
-      "predicted_home_score": 24,
+      "predicted_home_score": 22,
       "predicted_away_score": 22,
-      "predicted_total": 46,
-      "predicted_spread": 2,
+      "predicted_total": 44,
+      "predicted_spread": 0,
       "range_home": [
-        21,
-        25
+        16,
+        23
       ],
       "range_away": [
         19,
-        30
+        29
       ],
-      "confidence_score": 0.8448,
+      "confidence_score": 0.8335,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.7518,
+        "model_agreement": 0.7313,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.9028
       },
@@ -2879,21 +2125,21 @@
       "is_international": 0,
       "is_division_game": 1,
       "top_features": {
-        "elo_gap": -65.44,
+        "elo_gap": -147.95,
         "home_off_epa_per_play_r8": -0.09,
         "away_off_epa_per_play_r8": -0.05,
         "home_def_epa_per_play_r8": 0.03,
-        "away_def_epa_per_play_r8": -0.03,
+        "away_def_epa_per_play_r8": -0.06,
         "home_qb_epa_per_att_r8": -0.08,
         "away_qb_epa_per_att_r8": -0.01,
         "home_qb_start_share": 0.25,
-        "away_qb_start_share": 0.12,
+        "away_qb_start_share": 0.25,
         "rest_diff": 0.0,
         "h2h_avg_margin": 8.36,
         "h2h_n_games": 7.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_16_JAX_DAL",
@@ -2903,22 +2149,22 @@
       "game_date": "2026-12-27",
       "home_team": "DAL",
       "away_team": "JAX",
-      "predicted_home_score": 26,
-      "predicted_away_score": 25,
-      "predicted_total": 51,
-      "predicted_spread": 1,
+      "predicted_home_score": 24,
+      "predicted_away_score": 22,
+      "predicted_total": 46,
+      "predicted_spread": 2,
       "range_home": [
-        22,
-        31
+        14,
+        26
       ],
       "range_away": [
-        23,
-        27
+        15,
+        25
       ],
-      "confidence_score": 0.7437,
-      "confidence_label": "HIGH",
+      "confidence_score": 0.6776,
+      "confidence_label": "MEDIUM",
       "confidence_breakdown": {
-        "model_agreement": 0.7596,
+        "model_agreement": 0.6395,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.2
       },
@@ -2933,21 +2179,21 @@
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": -251.38,
-        "home_off_epa_per_play_r8": 0.12,
-        "away_off_epa_per_play_r8": 0.11,
-        "home_def_epa_per_play_r8": 0.08,
+        "elo_gap": -227.1,
+        "home_off_epa_per_play_r8": 0.11,
+        "away_off_epa_per_play_r8": 0.06,
+        "home_def_epa_per_play_r8": 0.09,
         "away_def_epa_per_play_r8": -0.1,
-        "home_qb_epa_per_att_r8": 0.21,
-        "away_qb_epa_per_att_r8": 0.25,
+        "home_qb_epa_per_att_r8": 0.19,
+        "away_qb_epa_per_att_r8": 0.15,
         "home_qb_start_share": 1.0,
         "away_qb_start_share": 1.0,
         "rest_diff": 0.0,
         "h2h_avg_margin": 0.0,
         "h2h_n_games": 2.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_16_LAC_MIA",
@@ -2957,22 +2203,22 @@
       "game_date": "2026-12-27",
       "home_team": "MIA",
       "away_team": "LAC",
-      "predicted_home_score": 20,
-      "predicted_away_score": 20,
-      "predicted_total": 40,
-      "predicted_spread": 0,
+      "predicted_home_score": 22,
+      "predicted_away_score": 23,
+      "predicted_total": 45,
+      "predicted_spread": -1,
       "range_home": [
         17,
-        25
+        24
       ],
       "range_away": [
-        18,
-        23
+        20,
+        24
       ],
-      "confidence_score": 0.8176,
+      "confidence_score": 0.8382,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.7857,
+        "model_agreement": 0.8231,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.5972
       },
@@ -2987,21 +2233,21 @@
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": -44.55,
-        "home_off_epa_per_play_r8": -0.11,
+        "elo_gap": -28.39,
+        "home_off_epa_per_play_r8": -0.1,
         "away_off_epa_per_play_r8": -0.15,
-        "home_def_epa_per_play_r8": -0.0,
-        "away_def_epa_per_play_r8": 0.04,
-        "home_qb_epa_per_att_r8": -0.22,
-        "away_qb_epa_per_att_r8": -0.22,
-        "home_qb_start_share": 0.38,
-        "away_qb_start_share": 0.12,
+        "home_def_epa_per_play_r8": 0.04,
+        "away_def_epa_per_play_r8": 0.06,
+        "home_qb_epa_per_att_r8": -0.17,
+        "away_qb_epa_per_att_r8": -0.19,
+        "home_qb_start_share": 0.5,
+        "away_qb_start_share": 0.88,
         "rest_diff": -3.0,
         "h2h_avg_margin": 0.09,
         "h2h_n_games": 4.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_16_NE_NYJ",
@@ -3011,22 +2257,22 @@
       "game_date": "2026-12-27",
       "home_team": "NYJ",
       "away_team": "NE",
-      "predicted_home_score": 22,
+      "predicted_home_score": 23,
       "predicted_away_score": 24,
-      "predicted_total": 46,
-      "predicted_spread": -2,
+      "predicted_total": 47,
+      "predicted_spread": -1,
       "range_home": [
+        16,
+        25
+      ],
+      "range_away": [
         18,
         24
       ],
-      "range_away": [
-        22,
-        25
-      ],
-      "confidence_score": 0.8682,
+      "confidence_score": 0.8096,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.8511,
+        "model_agreement": 0.7445,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.6944
       },
@@ -3041,21 +2287,21 @@
       "is_international": 0,
       "is_division_game": 1,
       "top_features": {
-        "elo_gap": -190.22,
+        "elo_gap": -221.67,
         "home_off_epa_per_play_r8": -0.01,
-        "away_off_epa_per_play_r8": 0.07,
+        "away_off_epa_per_play_r8": 0.06,
         "home_def_epa_per_play_r8": 0.06,
         "away_def_epa_per_play_r8": 0.04,
         "home_qb_epa_per_att_r8": 0.09,
-        "away_qb_epa_per_att_r8": 0.21,
+        "away_qb_epa_per_att_r8": 0.19,
         "home_qb_start_share": 1.0,
-        "away_qb_start_share": 0.0,
+        "away_qb_start_share": 0.12,
         "rest_diff": 1.0,
         "h2h_avg_margin": -4.46,
         "h2h_n_games": 7.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_16_SF_KC",
@@ -3065,22 +2311,22 @@
       "game_date": "2026-12-27",
       "home_team": "KC",
       "away_team": "SF",
-      "predicted_home_score": 28,
-      "predicted_away_score": 21,
+      "predicted_home_score": 26,
+      "predicted_away_score": 23,
       "predicted_total": 49,
-      "predicted_spread": 7,
+      "predicted_spread": 3,
       "range_home": [
-        22,
-        30
+        19,
+        26
       ],
       "range_away": [
-        20,
-        23
+        21,
+        25
       ],
-      "confidence_score": 0.8555,
+      "confidence_score": 0.8653,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.8171,
+        "model_agreement": 0.835,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.7344
       },
@@ -3095,21 +2341,21 @@
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": -202.47,
-        "home_off_epa_per_play_r8": 0.1,
-        "away_off_epa_per_play_r8": 0.14,
-        "home_def_epa_per_play_r8": -0.09,
+        "elo_gap": -164.01,
+        "home_off_epa_per_play_r8": 0.09,
+        "away_off_epa_per_play_r8": 0.16,
+        "home_def_epa_per_play_r8": -0.11,
         "away_def_epa_per_play_r8": -0.06,
-        "home_qb_epa_per_att_r8": 0.16,
-        "away_qb_epa_per_att_r8": 0.26,
+        "home_qb_epa_per_att_r8": 0.17,
+        "away_qb_epa_per_att_r8": 0.29,
         "home_qb_start_share": 1.0,
         "away_qb_start_share": 0.88,
         "rest_diff": -4.0,
         "h2h_avg_margin": 8.87,
         "h2h_n_games": 5.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_16_TB_ATL",
@@ -3119,22 +2365,22 @@
       "game_date": "2026-12-27",
       "home_team": "ATL",
       "away_team": "TB",
-      "predicted_home_score": 24,
-      "predicted_away_score": 21,
-      "predicted_total": 45,
-      "predicted_spread": 3,
+      "predicted_home_score": 22,
+      "predicted_away_score": 20,
+      "predicted_total": 42,
+      "predicted_spread": 2,
       "range_home": [
-        20,
-        29
+        17,
+        28
       ],
       "range_away": [
-        14,
-        24
+        15,
+        21
       ],
-      "confidence_score": 0.7845,
+      "confidence_score": 0.7846,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.68,
+        "model_agreement": 0.6803,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.7639
       },
@@ -3149,21 +2395,21 @@
       "is_international": 0,
       "is_division_game": 1,
       "top_features": {
-        "elo_gap": -64.57,
-        "home_off_epa_per_play_r8": -0.06,
-        "away_off_epa_per_play_r8": -0.03,
+        "elo_gap": -99.66,
+        "home_off_epa_per_play_r8": -0.13,
+        "away_off_epa_per_play_r8": -0.01,
         "home_def_epa_per_play_r8": 0.04,
-        "away_def_epa_per_play_r8": -0.05,
-        "home_qb_epa_per_att_r8": -0.12,
-        "away_qb_epa_per_att_r8": -0.24,
+        "away_def_epa_per_play_r8": -0.06,
+        "home_qb_epa_per_att_r8": -0.2,
+        "away_qb_epa_per_att_r8": -0.18,
         "home_qb_start_share": 1.0,
-        "away_qb_start_share": 0.62,
+        "away_qb_start_share": 0.75,
         "rest_diff": 0.0,
         "h2h_avg_margin": -1.89,
         "h2h_n_games": 7.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_16_TEN_LV",
@@ -3173,22 +2419,22 @@
       "game_date": "2026-12-27",
       "home_team": "LV",
       "away_team": "TEN",
-      "predicted_home_score": 25,
+      "predicted_home_score": 24,
       "predicted_away_score": 23,
-      "predicted_total": 48,
-      "predicted_spread": 2,
+      "predicted_total": 47,
+      "predicted_spread": 1,
       "range_home": [
-        20,
-        28
+        17,
+        26
       ],
       "range_away": [
-        16,
-        29
+        18,
+        24
       ],
-      "confidence_score": 0.6823,
+      "confidence_score": 0.7357,
       "confidence_label": "MEDIUM",
       "confidence_breakdown": {
-        "model_agreement": 0.648,
+        "model_agreement": 0.745,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.2
       },
@@ -3203,21 +2449,21 @@
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": 208.7,
+        "elo_gap": 149.3,
         "home_off_epa_per_play_r8": -0.04,
-        "away_off_epa_per_play_r8": -0.06,
+        "away_off_epa_per_play_r8": -0.03,
         "home_def_epa_per_play_r8": 0.15,
-        "away_def_epa_per_play_r8": 0.15,
+        "away_def_epa_per_play_r8": 0.14,
         "home_qb_epa_per_att_r8": 0.09,
-        "away_qb_epa_per_att_r8": -0.04,
+        "away_qb_epa_per_att_r8": 0.01,
         "home_qb_start_share": 0.38,
         "away_qb_start_share": 1.0,
         "rest_diff": 0.0,
         "h2h_avg_margin": 0.0,
         "h2h_n_games": 2.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_16_WAS_MIN",
@@ -3227,22 +2473,22 @@
       "game_date": "2026-12-27",
       "home_team": "MIN",
       "away_team": "WAS",
-      "predicted_home_score": 25,
-      "predicted_away_score": 20,
-      "predicted_total": 45,
-      "predicted_spread": 5,
+      "predicted_home_score": 27,
+      "predicted_away_score": 19,
+      "predicted_total": 46,
+      "predicted_spread": 8,
       "range_home": [
-        21,
-        29
+        20,
+        33
       ],
       "range_away": [
         13,
-        22
+        20
       ],
-      "confidence_score": 0.7195,
+      "confidence_score": 0.6925,
       "confidence_label": "MEDIUM",
       "confidence_breakdown": {
-        "model_agreement": 0.7157,
+        "model_agreement": 0.6666,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.2
       },
@@ -3257,21 +2503,21 @@
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": 183.6,
-        "home_off_epa_per_play_r8": -0.11,
-        "away_off_epa_per_play_r8": -0.03,
-        "home_def_epa_per_play_r8": -0.06,
-        "away_def_epa_per_play_r8": -0.01,
-        "home_qb_epa_per_att_r8": -0.06,
-        "away_qb_epa_per_att_r8": -0.05,
-        "home_qb_start_share": 0.38,
-        "away_qb_start_share": 0.88,
+        "elo_gap": 275.53,
+        "home_off_epa_per_play_r8": -0.08,
+        "away_off_epa_per_play_r8": -0.0,
+        "home_def_epa_per_play_r8": -0.03,
+        "away_def_epa_per_play_r8": 0.01,
+        "home_qb_epa_per_att_r8": -0.03,
+        "away_qb_epa_per_att_r8": -0.0,
+        "home_qb_start_share": 0.5,
+        "away_qb_start_share": 1.0,
         "rest_diff": 0.0,
         "h2h_avg_margin": 0.0,
         "h2h_n_games": 2.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_16_NYG_DET",
@@ -3282,21 +2528,21 @@
       "home_team": "DET",
       "away_team": "NYG",
       "predicted_home_score": 29,
-      "predicted_away_score": 20,
-      "predicted_total": 49,
-      "predicted_spread": 9,
+      "predicted_away_score": 19,
+      "predicted_total": 48,
+      "predicted_spread": 10,
       "range_home": [
-        27,
-        31
+        24,
+        35
       ],
       "range_away": [
-        14,
-        21
+        15,
+        23
       ],
-      "confidence_score": 0.7823,
-      "confidence_label": "HIGH",
+      "confidence_score": 0.7086,
+      "confidence_label": "MEDIUM",
       "confidence_breakdown": {
-        "model_agreement": 0.8298,
+        "model_agreement": 0.6958,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.2
       },
@@ -3311,21 +2557,21 @@
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": 144.86,
-        "home_off_epa_per_play_r8": 0.12,
-        "away_off_epa_per_play_r8": 0.01,
-        "home_def_epa_per_play_r8": 0.01,
-        "away_def_epa_per_play_r8": -0.05,
-        "home_qb_epa_per_att_r8": 0.16,
-        "away_qb_epa_per_att_r8": 0.02,
+        "elo_gap": 167.95,
+        "home_off_epa_per_play_r8": 0.1,
+        "away_off_epa_per_play_r8": 0.03,
+        "home_def_epa_per_play_r8": -0.05,
+        "away_def_epa_per_play_r8": 0.01,
+        "home_qb_epa_per_att_r8": 0.17,
+        "away_qb_epa_per_att_r8": 0.03,
         "home_qb_start_share": 1.0,
-        "away_qb_start_share": 0.62,
+        "away_qb_start_share": 0.75,
         "rest_diff": 0.0,
         "h2h_avg_margin": 0.0,
         "h2h_n_games": 2.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_17_BAL_CIN",
@@ -3335,22 +2581,22 @@
       "game_date": "2026-12-31",
       "home_team": "CIN",
       "away_team": "BAL",
-      "predicted_home_score": 27,
-      "predicted_away_score": 19,
-      "predicted_total": 46,
-      "predicted_spread": 8,
+      "predicted_home_score": 25,
+      "predicted_away_score": 20,
+      "predicted_total": 45,
+      "predicted_spread": 5,
       "range_home": [
-        15,
-        29
+        16,
+        26
       ],
       "range_away": [
-        13,
-        22
+        15,
+        23
       ],
-      "confidence_score": 0.7759,
+      "confidence_score": 0.828,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.6,
+        "model_agreement": 0.6947,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 1.0
       },
@@ -3365,12 +2611,12 @@
       "is_international": 0,
       "is_division_game": 1,
       "top_features": {
-        "elo_gap": 327.29,
-        "home_off_epa_per_play_r8": 0.15,
+        "elo_gap": 244.78,
+        "home_off_epa_per_play_r8": 0.13,
         "away_off_epa_per_play_r8": -0.09,
-        "home_def_epa_per_play_r8": 0.03,
+        "home_def_epa_per_play_r8": 0.02,
         "away_def_epa_per_play_r8": 0.03,
-        "home_qb_epa_per_att_r8": 0.32,
+        "home_qb_epa_per_att_r8": 0.29,
         "away_qb_epa_per_att_r8": -0.08,
         "home_qb_start_share": 1.0,
         "away_qb_start_share": 0.25,
@@ -3378,8 +2624,8 @@
         "h2h_avg_margin": 0.98,
         "h2h_n_games": 7.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_17_BUF_MIA",
@@ -3389,22 +2635,22 @@
       "game_date": "2027-01-03",
       "home_team": "MIA",
       "away_team": "BUF",
-      "predicted_home_score": 18,
-      "predicted_away_score": 26,
-      "predicted_total": 44,
-      "predicted_spread": -8,
+      "predicted_home_score": 20,
+      "predicted_away_score": 25,
+      "predicted_total": 45,
+      "predicted_spread": -5,
       "range_home": [
         13,
-        24
+        23
       ],
       "range_away": [
-        20,
-        30
+        23,
+        27
       ],
-      "confidence_score": 0.7611,
+      "confidence_score": 0.8409,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.647,
+        "model_agreement": 0.7921,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.7292
       },
@@ -3419,21 +2665,21 @@
       "is_international": 0,
       "is_division_game": 1,
       "top_features": {
-        "elo_gap": -589.28,
-        "home_off_epa_per_play_r8": -0.11,
+        "elo_gap": -566.61,
+        "home_off_epa_per_play_r8": -0.1,
         "away_off_epa_per_play_r8": 0.08,
-        "home_def_epa_per_play_r8": -0.0,
-        "away_def_epa_per_play_r8": -0.11,
-        "home_qb_epa_per_att_r8": -0.22,
-        "away_qb_epa_per_att_r8": 0.06,
-        "home_qb_start_share": 0.38,
+        "home_def_epa_per_play_r8": 0.04,
+        "away_def_epa_per_play_r8": -0.12,
+        "home_qb_epa_per_att_r8": -0.17,
+        "away_qb_epa_per_att_r8": 0.05,
+        "home_qb_start_share": 0.5,
         "away_qb_start_share": 1.0,
         "rest_diff": -2.0,
         "h2h_avg_margin": -5.92,
         "h2h_n_games": 7.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_17_DEN_NE",
@@ -3443,22 +2689,22 @@
       "game_date": "2027-01-03",
       "home_team": "NE",
       "away_team": "DEN",
-      "predicted_home_score": 23,
-      "predicted_away_score": 19,
+      "predicted_home_score": 22,
+      "predicted_away_score": 20,
       "predicted_total": 42,
-      "predicted_spread": 4,
+      "predicted_spread": 2,
       "range_home": [
         17,
-        26
+        24
       ],
       "range_away": [
-        12,
+        17,
         22
       ],
-      "confidence_score": 0.784,
+      "confidence_score": 0.8504,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.6966,
+        "model_agreement": 0.8173,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.7
       },
@@ -3473,21 +2719,21 @@
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": -105.52,
-        "home_off_epa_per_play_r8": 0.07,
-        "away_off_epa_per_play_r8": -0.02,
+        "elo_gap": -82.86,
+        "home_off_epa_per_play_r8": 0.06,
+        "away_off_epa_per_play_r8": 0.0,
         "home_def_epa_per_play_r8": 0.04,
-        "away_def_epa_per_play_r8": -0.03,
-        "home_qb_epa_per_att_r8": 0.21,
-        "away_qb_epa_per_att_r8": -0.02,
-        "home_qb_start_share": 0.0,
+        "away_def_epa_per_play_r8": -0.06,
+        "home_qb_epa_per_att_r8": 0.19,
+        "away_qb_epa_per_att_r8": 0.04,
+        "home_qb_start_share": 0.12,
         "away_qb_start_share": 1.0,
         "rest_diff": -2.0,
         "h2h_avg_margin": 0.44,
         "h2h_n_games": 3.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_17_DET_CHI",
@@ -3498,21 +2744,21 @@
       "home_team": "CHI",
       "away_team": "DET",
       "predicted_home_score": 26,
-      "predicted_away_score": 24,
-      "predicted_total": 50,
-      "predicted_spread": 2,
+      "predicted_away_score": 21,
+      "predicted_total": 47,
+      "predicted_spread": 5,
       "range_home": [
-        22,
-        28
+        23,
+        27
       ],
       "range_away": [
-        20,
-        26
+        16,
+        23
       ],
-      "confidence_score": 0.8599,
+      "confidence_score": 0.8751,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.7935,
+        "model_agreement": 0.8212,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.8507
       },
@@ -3527,21 +2773,21 @@
       "is_international": 0,
       "is_division_game": 1,
       "top_features": {
-        "elo_gap": 93.25,
+        "elo_gap": 128.83,
         "home_off_epa_per_play_r8": -0.02,
-        "away_off_epa_per_play_r8": 0.12,
-        "home_def_epa_per_play_r8": -0.03,
-        "away_def_epa_per_play_r8": 0.01,
-        "home_qb_epa_per_att_r8": 0.06,
-        "away_qb_epa_per_att_r8": 0.16,
-        "home_qb_start_share": 0.75,
+        "away_off_epa_per_play_r8": 0.1,
+        "home_def_epa_per_play_r8": -0.05,
+        "away_def_epa_per_play_r8": -0.05,
+        "home_qb_epa_per_att_r8": 0.05,
+        "away_qb_epa_per_att_r8": 0.17,
+        "home_qb_start_share": 0.88,
         "away_qb_start_share": 1.0,
         "rest_diff": 3.0,
         "h2h_avg_margin": -5.28,
         "h2h_n_games": 7.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_17_IND_CLE",
@@ -3551,22 +2797,22 @@
       "game_date": "2027-01-03",
       "home_team": "CLE",
       "away_team": "IND",
-      "predicted_home_score": 21,
-      "predicted_away_score": 18,
-      "predicted_total": 39,
-      "predicted_spread": 3,
+      "predicted_home_score": 24,
+      "predicted_away_score": 16,
+      "predicted_total": 40,
+      "predicted_spread": 8,
       "range_home": [
-        13,
-        23
+        19,
+        27
       ],
       "range_away": [
-        16,
-        21
+        14,
+        18
       ],
-      "confidence_score": 0.7278,
-      "confidence_label": "MEDIUM",
+      "confidence_score": 0.7709,
+      "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.7308,
+        "model_agreement": 0.8092,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.2
       },
@@ -3581,21 +2827,21 @@
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": 139.49,
+        "elo_gap": 222.0,
         "home_off_epa_per_play_r8": -0.05,
         "away_off_epa_per_play_r8": -0.15,
-        "home_def_epa_per_play_r8": -0.03,
+        "home_def_epa_per_play_r8": -0.06,
         "away_def_epa_per_play_r8": 0.02,
         "home_qb_epa_per_att_r8": -0.01,
         "away_qb_epa_per_att_r8": -0.23,
-        "home_qb_start_share": 0.12,
+        "home_qb_start_share": 0.25,
         "away_qb_start_share": 0.12,
         "rest_diff": 0.0,
         "h2h_avg_margin": 0.0,
         "h2h_n_games": 2.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_17_KC_LAC",
@@ -3605,22 +2851,22 @@
       "game_date": "2027-01-03",
       "home_team": "LAC",
       "away_team": "KC",
-      "predicted_home_score": 20,
+      "predicted_home_score": 22,
       "predicted_away_score": 24,
-      "predicted_total": 44,
-      "predicted_spread": -4,
+      "predicted_total": 46,
+      "predicted_spread": -2,
       "range_home": [
-        16,
-        22
+        17,
+        23
       ],
       "range_away": [
-        21,
-        28
+        19,
+        25
       ],
-      "confidence_score": 0.8576,
+      "confidence_score": 0.8587,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.794,
+        "model_agreement": 0.7959,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.8333
       },
@@ -3635,21 +2881,21 @@
       "is_international": 0,
       "is_division_game": 1,
       "top_features": {
-        "elo_gap": -346.12,
+        "elo_gap": -422.47,
         "home_off_epa_per_play_r8": -0.15,
-        "away_off_epa_per_play_r8": 0.1,
-        "home_def_epa_per_play_r8": 0.04,
-        "away_def_epa_per_play_r8": -0.09,
-        "home_qb_epa_per_att_r8": -0.22,
-        "away_qb_epa_per_att_r8": 0.16,
-        "home_qb_start_share": 0.12,
+        "away_off_epa_per_play_r8": 0.09,
+        "home_def_epa_per_play_r8": 0.06,
+        "away_def_epa_per_play_r8": -0.11,
+        "home_qb_epa_per_att_r8": -0.19,
+        "away_qb_epa_per_att_r8": 0.17,
+        "home_qb_start_share": 0.88,
         "away_qb_start_share": 1.0,
         "rest_diff": 0.0,
         "h2h_avg_margin": -3.62,
         "h2h_n_games": 7.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_17_LA_TB",
@@ -3659,22 +2905,22 @@
       "game_date": "2027-01-03",
       "home_team": "TB",
       "away_team": "LA",
-      "predicted_home_score": 22,
-      "predicted_away_score": 25,
-      "predicted_total": 47,
-      "predicted_spread": -3,
+      "predicted_home_score": 21,
+      "predicted_away_score": 22,
+      "predicted_total": 43,
+      "predicted_spread": -1,
       "range_home": [
         19,
-        27
+        24
       ],
       "range_away": [
-        21,
-        34
+        19,
+        30
       ],
-      "confidence_score": 0.7721,
+      "confidence_score": 0.8162,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.6373,
+        "model_agreement": 0.7173,
         "feature_completeness": 0.9555,
         "h2h_data_quality": 0.9
       },
@@ -3689,21 +2935,21 @@
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": -268.36,
-        "home_off_epa_per_play_r8": -0.03,
-        "away_off_epa_per_play_r8": 0.06,
-        "home_def_epa_per_play_r8": -0.05,
-        "away_def_epa_per_play_r8": -0.15,
-        "home_qb_epa_per_att_r8": -0.24,
-        "away_qb_epa_per_att_r8": 0.11,
-        "home_qb_start_share": 0.62,
+        "elo_gap": -192.01,
+        "home_off_epa_per_play_r8": -0.01,
+        "away_off_epa_per_play_r8": 0.05,
+        "home_def_epa_per_play_r8": -0.06,
+        "away_def_epa_per_play_r8": -0.12,
+        "home_qb_epa_per_att_r8": -0.18,
+        "away_qb_epa_per_att_r8": 0.07,
+        "home_qb_start_share": 0.75,
         "away_qb_start_share": 1.0,
         "rest_diff": -2.0,
         "h2h_avg_margin": -9.15,
         "h2h_n_games": 5.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_17_LV_ARI",
@@ -3713,22 +2959,22 @@
       "game_date": "2027-01-03",
       "home_team": "ARI",
       "away_team": "LV",
-      "predicted_home_score": 22,
-      "predicted_away_score": 22,
-      "predicted_total": 44,
-      "predicted_spread": 0,
+      "predicted_home_score": 25,
+      "predicted_away_score": 23,
+      "predicted_total": 48,
+      "predicted_spread": 2,
       "range_home": [
-        19,
-        26
+        18,
+        27
       ],
       "range_away": [
         19,
-        27
+        29
       ],
-      "confidence_score": 0.7328,
+      "confidence_score": 0.7072,
       "confidence_label": "MEDIUM",
       "confidence_breakdown": {
-        "model_agreement": 0.7398,
+        "model_agreement": 0.6933,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.2
       },
@@ -3743,21 +2989,21 @@
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": -129.26,
+        "elo_gap": -112.69,
         "home_off_epa_per_play_r8": -0.12,
         "away_off_epa_per_play_r8": -0.04,
-        "home_def_epa_per_play_r8": 0.09,
+        "home_def_epa_per_play_r8": 0.06,
         "away_def_epa_per_play_r8": 0.15,
-        "home_qb_epa_per_att_r8": -0.28,
+        "home_qb_epa_per_att_r8": -0.16,
         "away_qb_epa_per_att_r8": 0.09,
-        "home_qb_start_share": 0.0,
+        "home_qb_start_share": 0.12,
         "away_qb_start_share": 0.38,
         "rest_diff": 0.0,
         "h2h_avg_margin": 0.0,
         "h2h_n_games": 2.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_17_MIN_NYJ",
@@ -3768,21 +3014,21 @@
       "home_team": "NYJ",
       "away_team": "MIN",
       "predicted_home_score": 22,
-      "predicted_away_score": 21,
-      "predicted_total": 43,
-      "predicted_spread": 1,
+      "predicted_away_score": 23,
+      "predicted_total": 45,
+      "predicted_spread": -1,
       "range_home": [
-        16,
+        17,
         24
       ],
       "range_away": [
-        19,
-        26
+        18,
+        24
       ],
-      "confidence_score": 0.7992,
+      "confidence_score": 0.8152,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.766,
+        "model_agreement": 0.795,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.5469
       },
@@ -3797,21 +3043,21 @@
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": -300.84,
+        "elo_gap": -333.36,
         "home_off_epa_per_play_r8": -0.01,
-        "away_off_epa_per_play_r8": -0.11,
+        "away_off_epa_per_play_r8": -0.08,
         "home_def_epa_per_play_r8": 0.06,
-        "away_def_epa_per_play_r8": -0.06,
+        "away_def_epa_per_play_r8": -0.03,
         "home_qb_epa_per_att_r8": 0.09,
-        "away_qb_epa_per_att_r8": -0.06,
+        "away_qb_epa_per_att_r8": -0.03,
         "home_qb_start_share": 1.0,
-        "away_qb_start_share": 0.38,
+        "away_qb_start_share": 0.5,
         "rest_diff": 0.0,
         "h2h_avg_margin": -7.54,
         "h2h_n_games": 3.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_17_NO_ATL",
@@ -3821,22 +3067,22 @@
       "game_date": "2027-01-03",
       "home_team": "ATL",
       "away_team": "NO",
-      "predicted_home_score": 25,
-      "predicted_away_score": 20,
-      "predicted_total": 45,
-      "predicted_spread": 5,
+      "predicted_home_score": 21,
+      "predicted_away_score": 21,
+      "predicted_total": 42,
+      "predicted_spread": 0,
       "range_home": [
-        20,
-        35
+        18,
+        34
       ],
       "range_away": [
-        14,
-        24
+        16,
+        22
       ],
-      "confidence_score": 0.7156,
+      "confidence_score": 0.7373,
       "confidence_label": "MEDIUM",
       "confidence_breakdown": {
-        "model_agreement": 0.5737,
+        "model_agreement": 0.6133,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.6944
       },
@@ -3851,21 +3097,21 @@
       "is_international": 0,
       "is_division_game": 1,
       "top_features": {
-        "elo_gap": 1.83,
-        "home_off_epa_per_play_r8": -0.06,
+        "elo_gap": 19.24,
+        "home_off_epa_per_play_r8": -0.13,
         "away_off_epa_per_play_r8": -0.09,
         "home_def_epa_per_play_r8": 0.04,
-        "away_def_epa_per_play_r8": 0.0,
-        "home_qb_epa_per_att_r8": -0.12,
-        "away_qb_epa_per_att_r8": -0.04,
+        "away_def_epa_per_play_r8": -0.03,
+        "home_qb_epa_per_att_r8": -0.2,
+        "away_qb_epa_per_att_r8": -0.05,
         "home_qb_start_share": 1.0,
-        "away_qb_start_share": 0.0,
+        "away_qb_start_share": 0.12,
         "rest_diff": 0.0,
         "h2h_avg_margin": 3.17,
         "h2h_n_games": 7.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_17_NYG_DAL",
@@ -3875,22 +3121,22 @@
       "game_date": "2027-01-03",
       "home_team": "DAL",
       "away_team": "NYG",
-      "predicted_home_score": 29,
-      "predicted_away_score": 22,
-      "predicted_total": 51,
+      "predicted_home_score": 28,
+      "predicted_away_score": 21,
+      "predicted_total": 49,
       "predicted_spread": 7,
       "range_home": [
-        24,
-        30
+        23,
+        33
       ],
       "range_away": [
-        20,
-        27
+        17,
+        26
       ],
-      "confidence_score": 0.839,
+      "confidence_score": 0.7795,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.7885,
+        "model_agreement": 0.6804,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.7292
       },
@@ -3905,21 +3151,21 @@
       "is_international": 0,
       "is_division_game": 1,
       "top_features": {
-        "elo_gap": -96.57,
-        "home_off_epa_per_play_r8": 0.12,
-        "away_off_epa_per_play_r8": 0.01,
-        "home_def_epa_per_play_r8": 0.08,
-        "away_def_epa_per_play_r8": -0.05,
-        "home_qb_epa_per_att_r8": 0.21,
-        "away_qb_epa_per_att_r8": 0.02,
+        "elo_gap": -105.08,
+        "home_off_epa_per_play_r8": 0.11,
+        "away_off_epa_per_play_r8": 0.03,
+        "home_def_epa_per_play_r8": 0.09,
+        "away_def_epa_per_play_r8": 0.01,
+        "home_qb_epa_per_att_r8": 0.19,
+        "away_qb_epa_per_att_r8": 0.03,
         "home_qb_start_share": 1.0,
-        "away_qb_start_share": 0.62,
+        "away_qb_start_share": 0.75,
         "rest_diff": 1.0,
         "h2h_avg_margin": 2.84,
         "h2h_n_games": 7.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_17_PHI_SF",
@@ -3934,17 +3180,17 @@
       "predicted_total": 43,
       "predicted_spread": 11,
       "range_home": [
-        22,
-        28
+        21,
+        30
       ],
       "range_away": [
-        11,
+        13,
         19
       ],
-      "confidence_score": 0.8546,
+      "confidence_score": 0.826,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.7856,
+        "model_agreement": 0.7337,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.8438
       },
@@ -3959,21 +3205,21 @@
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": 488.2,
-        "home_off_epa_per_play_r8": 0.14,
-        "away_off_epa_per_play_r8": -0.12,
+        "elo_gap": 517.72,
+        "home_off_epa_per_play_r8": 0.16,
+        "away_off_epa_per_play_r8": -0.08,
         "home_def_epa_per_play_r8": -0.06,
         "away_def_epa_per_play_r8": 0.05,
-        "home_qb_epa_per_att_r8": 0.26,
-        "away_qb_epa_per_att_r8": -0.14,
+        "home_qb_epa_per_att_r8": 0.29,
+        "away_qb_epa_per_att_r8": -0.12,
         "home_qb_start_share": 0.88,
-        "away_qb_start_share": 0.38,
+        "away_qb_start_share": 0.5,
         "rest_diff": -3.0,
         "h2h_avg_margin": 1.76,
         "h2h_n_games": 5.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_17_PIT_TEN",
@@ -3984,21 +3230,21 @@
       "home_team": "TEN",
       "away_team": "PIT",
       "predicted_home_score": 23,
-      "predicted_away_score": 23,
-      "predicted_total": 46,
-      "predicted_spread": 0,
+      "predicted_away_score": 24,
+      "predicted_total": 47,
+      "predicted_spread": -1,
       "range_home": [
-        19,
+        17,
         27
       ],
       "range_away": [
         21,
-        32
+        27
       ],
-      "confidence_score": 0.7455,
+      "confidence_score": 0.7781,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.6616,
+        "model_agreement": 0.7209,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.5712
       },
@@ -4013,21 +3259,21 @@
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": -426.36,
-        "home_off_epa_per_play_r8": -0.06,
+        "elo_gap": -387.92,
+        "home_off_epa_per_play_r8": -0.03,
         "away_off_epa_per_play_r8": 0.01,
-        "home_def_epa_per_play_r8": 0.15,
-        "away_def_epa_per_play_r8": -0.06,
-        "home_qb_epa_per_att_r8": -0.04,
-        "away_qb_epa_per_att_r8": 0.03,
+        "home_def_epa_per_play_r8": 0.14,
+        "away_def_epa_per_play_r8": -0.07,
+        "home_qb_epa_per_att_r8": 0.01,
+        "away_qb_epa_per_att_r8": 0.06,
         "home_qb_start_share": 1.0,
-        "away_qb_start_share": 0.12,
+        "away_qb_start_share": 0.25,
         "rest_diff": 0.0,
         "h2h_avg_margin": -3.57,
         "h2h_n_games": 3.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_17_SEA_CAR",
@@ -4037,22 +3283,22 @@
       "game_date": "2027-01-03",
       "home_team": "CAR",
       "away_team": "SEA",
-      "predicted_home_score": 24,
-      "predicted_away_score": 21,
-      "predicted_total": 45,
-      "predicted_spread": 3,
+      "predicted_home_score": 22,
+      "predicted_away_score": 22,
+      "predicted_total": 44,
+      "predicted_spread": 0,
       "range_home": [
-        20,
+        16,
         26
       ],
       "range_away": [
-        19,
+        18,
         25
       ],
-      "confidence_score": 0.8418,
+      "confidence_score": 0.795,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.8017,
+        "model_agreement": 0.7166,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.7
       },
@@ -4067,21 +3313,21 @@
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": -170.8,
-        "home_off_epa_per_play_r8": 0.04,
-        "away_off_epa_per_play_r8": -0.05,
+        "elo_gap": -224.78,
+        "home_off_epa_per_play_r8": 0.02,
+        "away_off_epa_per_play_r8": -0.02,
         "home_def_epa_per_play_r8": 0.02,
-        "away_def_epa_per_play_r8": -0.07,
-        "home_qb_epa_per_att_r8": 0.01,
-        "away_qb_epa_per_att_r8": 0.0,
+        "away_def_epa_per_play_r8": -0.08,
+        "home_qb_epa_per_att_r8": -0.04,
+        "away_qb_epa_per_att_r8": 0.08,
         "home_qb_start_share": 1.0,
-        "away_qb_start_share": 0.5,
+        "away_qb_start_share": 0.62,
         "rest_diff": -2.0,
         "h2h_avg_margin": -8.13,
         "h2h_n_games": 3.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_17_WAS_JAX",
@@ -4091,22 +3337,22 @@
       "game_date": "2027-01-03",
       "home_team": "JAX",
       "away_team": "WAS",
-      "predicted_home_score": 32,
+      "predicted_home_score": 28,
       "predicted_away_score": 21,
-      "predicted_total": 53,
-      "predicted_spread": 11,
+      "predicted_total": 49,
+      "predicted_spread": 7,
       "range_home": [
-        25,
-        35
+        23,
+        30
       ],
       "range_away": [
-        19,
-        25
+        9,
+        22
       ],
-      "confidence_score": 0.7306,
+      "confidence_score": 0.6881,
       "confidence_label": "MEDIUM",
       "confidence_breakdown": {
-        "model_agreement": 0.7358,
+        "model_agreement": 0.6586,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.2
       },
@@ -4121,21 +3367,21 @@
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": 216.16,
-        "home_off_epa_per_play_r8": 0.11,
-        "away_off_epa_per_play_r8": -0.03,
+        "elo_gap": 229.84,
+        "home_off_epa_per_play_r8": 0.06,
+        "away_off_epa_per_play_r8": -0.0,
         "home_def_epa_per_play_r8": -0.1,
-        "away_def_epa_per_play_r8": -0.01,
-        "home_qb_epa_per_att_r8": 0.25,
-        "away_qb_epa_per_att_r8": -0.05,
+        "away_def_epa_per_play_r8": 0.01,
+        "home_qb_epa_per_att_r8": 0.15,
+        "away_qb_epa_per_att_r8": -0.0,
         "home_qb_start_share": 1.0,
-        "away_qb_start_share": 0.88,
+        "away_qb_start_share": 1.0,
         "rest_diff": 0.0,
         "h2h_avg_margin": 0.0,
         "h2h_n_games": 2.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_17_HOU_GB",
@@ -4145,22 +3391,22 @@
       "game_date": "2027-01-04",
       "home_team": "GB",
       "away_team": "HOU",
-      "predicted_home_score": 21,
-      "predicted_away_score": 23,
-      "predicted_total": 44,
-      "predicted_spread": -2,
+      "predicted_home_score": 22,
+      "predicted_away_score": 19,
+      "predicted_total": 41,
+      "predicted_spread": 3,
       "range_home": [
-        18,
-        23
+        19,
+        25
       ],
       "range_away": [
-        21,
-        27
+        18,
+        20
       ],
-      "confidence_score": 0.8381,
+      "confidence_score": 0.8699,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.8268,
+        "model_agreement": 0.8845,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.5833
       },
@@ -4175,21 +3421,21 @@
       "is_international": 0,
       "is_division_game": 0,
       "top_features": {
-        "elo_gap": -18.87,
-        "home_off_epa_per_play_r8": 0.01,
-        "away_off_epa_per_play_r8": 0.08,
+        "elo_gap": 29.65,
+        "home_off_epa_per_play_r8": 0.02,
+        "away_off_epa_per_play_r8": 0.06,
         "home_def_epa_per_play_r8": -0.07,
-        "away_def_epa_per_play_r8": -0.03,
-        "home_qb_epa_per_att_r8": 0.18,
-        "away_qb_epa_per_att_r8": 0.22,
+        "away_def_epa_per_play_r8": -0.04,
+        "home_qb_epa_per_att_r8": 0.19,
+        "away_qb_epa_per_att_r8": 0.18,
         "home_qb_start_share": 1.0,
         "away_qb_start_share": 1.0,
         "rest_diff": -1.0,
         "h2h_avg_margin": 6.67,
         "h2h_n_games": 3.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_18_ATL_CAR",
@@ -4200,21 +3446,21 @@
       "home_team": "CAR",
       "away_team": "ATL",
       "predicted_home_score": 27,
-      "predicted_away_score": 19,
-      "predicted_total": 46,
-      "predicted_spread": 8,
+      "predicted_away_score": 21,
+      "predicted_total": 48,
+      "predicted_spread": 6,
       "range_home": [
-        22,
-        31
+        20,
+        33
       ],
       "range_away": [
-        17,
-        26
+        16,
+        23
       ],
-      "confidence_score": 0.7863,
+      "confidence_score": 0.7729,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.6833,
+        "model_agreement": 0.6589,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.7639
       },
@@ -4229,21 +3475,21 @@
       "is_international": 0,
       "is_division_game": 1,
       "top_features": {
-        "elo_gap": 162.15,
-        "home_off_epa_per_play_r8": 0.04,
-        "away_off_epa_per_play_r8": -0.06,
+        "elo_gap": 139.77,
+        "home_off_epa_per_play_r8": 0.02,
+        "away_off_epa_per_play_r8": -0.13,
         "home_def_epa_per_play_r8": 0.02,
         "away_def_epa_per_play_r8": 0.04,
-        "home_qb_epa_per_att_r8": 0.01,
-        "away_qb_epa_per_att_r8": -0.12,
+        "home_qb_epa_per_att_r8": -0.04,
+        "away_qb_epa_per_att_r8": -0.2,
         "home_qb_start_share": 1.0,
         "away_qb_start_share": 1.0,
         "rest_diff": 0.0,
         "h2h_avg_margin": 7.37,
         "h2h_n_games": 7.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_18_CHI_MIN",
@@ -4253,22 +3499,22 @@
       "game_date": "2027-01-10",
       "home_team": "MIN",
       "away_team": "CHI",
-      "predicted_home_score": 23,
+      "predicted_home_score": 27,
       "predicted_away_score": 21,
-      "predicted_total": 44,
-      "predicted_spread": 2,
+      "predicted_total": 48,
+      "predicted_spread": 6,
       "range_home": [
-        20,
-        28
+        19,
+        30
       ],
       "range_away": [
-        18,
-        23
+        20,
+        25
       ],
-      "confidence_score": 0.8555,
+      "confidence_score": 0.8329,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.7759,
+        "model_agreement": 0.7348,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.8854
       },
@@ -4283,21 +3529,21 @@
       "is_international": 0,
       "is_division_game": 1,
       "top_features": {
-        "elo_gap": -115.86,
-        "home_off_epa_per_play_r8": -0.11,
+        "elo_gap": -129.07,
+        "home_off_epa_per_play_r8": -0.08,
         "away_off_epa_per_play_r8": -0.02,
-        "home_def_epa_per_play_r8": -0.06,
-        "away_def_epa_per_play_r8": -0.03,
-        "home_qb_epa_per_att_r8": -0.06,
-        "away_qb_epa_per_att_r8": 0.06,
-        "home_qb_start_share": 0.38,
-        "away_qb_start_share": 0.75,
+        "home_def_epa_per_play_r8": -0.03,
+        "away_def_epa_per_play_r8": -0.05,
+        "home_qb_epa_per_att_r8": -0.03,
+        "away_qb_epa_per_att_r8": 0.05,
+        "home_qb_start_share": 0.5,
+        "away_qb_start_share": 0.88,
         "rest_diff": 0.0,
         "h2h_avg_margin": 4.01,
         "h2h_n_games": 7.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_18_CLE_CIN",
@@ -4307,22 +3553,22 @@
       "game_date": "2027-01-10",
       "home_team": "CIN",
       "away_team": "CLE",
-      "predicted_home_score": 25,
-      "predicted_away_score": 18,
-      "predicted_total": 43,
+      "predicted_home_score": 27,
+      "predicted_away_score": 20,
+      "predicted_total": 47,
       "predicted_spread": 7,
       "range_home": [
-        18,
-        27
+        23,
+        28
       ],
       "range_away": [
-        15,
-        32
+        17,
+        30
       ],
-      "confidence_score": 0.7462,
+      "confidence_score": 0.82,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.5461,
+        "model_agreement": 0.6802,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 1.0
       },
@@ -4337,21 +3583,21 @@
       "is_international": 0,
       "is_division_game": 1,
       "top_features": {
-        "elo_gap": 261.85,
-        "home_off_epa_per_play_r8": 0.15,
+        "elo_gap": 96.83,
+        "home_off_epa_per_play_r8": 0.13,
         "away_off_epa_per_play_r8": -0.05,
-        "home_def_epa_per_play_r8": 0.03,
-        "away_def_epa_per_play_r8": -0.03,
-        "home_qb_epa_per_att_r8": 0.32,
+        "home_def_epa_per_play_r8": 0.02,
+        "away_def_epa_per_play_r8": -0.06,
+        "home_qb_epa_per_att_r8": 0.29,
         "away_qb_epa_per_att_r8": -0.01,
         "home_qb_start_share": 1.0,
-        "away_qb_start_share": 0.12,
+        "away_qb_start_share": 0.25,
         "rest_diff": 3.0,
-        "h2h_avg_margin": 3.77,
-        "h2h_n_games": 6.0
+        "h2h_avg_margin": -0.68,
+        "h2h_n_games": 7.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_18_DAL_WAS",
@@ -4361,22 +3607,22 @@
       "game_date": "2027-01-10",
       "home_team": "WAS",
       "away_team": "DAL",
-      "predicted_home_score": 24,
+      "predicted_home_score": 26,
       "predicted_away_score": 22,
-      "predicted_total": 46,
-      "predicted_spread": 2,
+      "predicted_total": 48,
+      "predicted_spread": 4,
       "range_home": [
-        18,
-        25
+        21,
+        27
       ],
       "range_away": [
-        19,
-        25
+        15,
+        24
       ],
-      "confidence_score": 0.8613,
+      "confidence_score": 0.8411,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.8007,
+        "model_agreement": 0.7641,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.8333
       },
@@ -4391,21 +3637,21 @@
       "is_international": 0,
       "is_division_game": 1,
       "top_features": {
-        "elo_gap": 35.22,
-        "home_off_epa_per_play_r8": -0.03,
-        "away_off_epa_per_play_r8": 0.12,
-        "home_def_epa_per_play_r8": -0.01,
-        "away_def_epa_per_play_r8": 0.08,
-        "home_qb_epa_per_att_r8": -0.05,
-        "away_qb_epa_per_att_r8": 0.21,
-        "home_qb_start_share": 0.88,
+        "elo_gap": -2.74,
+        "home_off_epa_per_play_r8": -0.0,
+        "away_off_epa_per_play_r8": 0.11,
+        "home_def_epa_per_play_r8": 0.01,
+        "away_def_epa_per_play_r8": 0.09,
+        "home_qb_epa_per_att_r8": -0.0,
+        "away_qb_epa_per_att_r8": 0.19,
+        "home_qb_start_share": 1.0,
         "away_qb_start_share": 1.0,
         "rest_diff": 0.0,
         "h2h_avg_margin": -12.25,
         "h2h_n_games": 7.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_18_DET_GB",
@@ -4415,22 +3661,22 @@
       "game_date": "2027-01-10",
       "home_team": "GB",
       "away_team": "DET",
-      "predicted_home_score": 23,
-      "predicted_away_score": 25,
-      "predicted_total": 48,
-      "predicted_spread": -2,
+      "predicted_home_score": 22,
+      "predicted_away_score": 23,
+      "predicted_total": 45,
+      "predicted_spread": -1,
       "range_home": [
-        18,
-        24
+        19,
+        23
       ],
       "range_away": [
-        23,
-        27
+        21,
+        24
       ],
-      "confidence_score": 0.8739,
+      "confidence_score": 0.9106,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.8188,
+        "model_agreement": 0.8857,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.8507
       },
@@ -4445,21 +3691,21 @@
       "is_international": 0,
       "is_division_game": 1,
       "top_features": {
-        "elo_gap": -152.92,
-        "home_off_epa_per_play_r8": 0.01,
-        "away_off_epa_per_play_r8": 0.12,
+        "elo_gap": -135.5,
+        "home_off_epa_per_play_r8": 0.02,
+        "away_off_epa_per_play_r8": 0.1,
         "home_def_epa_per_play_r8": -0.07,
-        "away_def_epa_per_play_r8": 0.01,
-        "home_qb_epa_per_att_r8": 0.18,
-        "away_qb_epa_per_att_r8": 0.16,
+        "away_def_epa_per_play_r8": -0.05,
+        "home_qb_epa_per_att_r8": 0.19,
+        "away_qb_epa_per_att_r8": 0.17,
         "home_qb_start_share": 1.0,
         "away_qb_start_share": 1.0,
         "rest_diff": -1.0,
         "h2h_avg_margin": 0.66,
         "h2h_n_games": 7.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_18_JAX_IND",
@@ -4470,21 +3716,21 @@
       "home_team": "IND",
       "away_team": "JAX",
       "predicted_home_score": 21,
-      "predicted_away_score": 26,
-      "predicted_total": 47,
-      "predicted_spread": -5,
+      "predicted_away_score": 24,
+      "predicted_total": 45,
+      "predicted_spread": -3,
       "range_home": [
-        16,
-        23
+        11,
+        24
       ],
       "range_away": [
-        21,
-        29
+        20,
+        26
       ],
-      "confidence_score": 0.8551,
+      "confidence_score": 0.8127,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.7468,
+        "model_agreement": 0.6697,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.9896
       },
@@ -4499,21 +3745,21 @@
       "is_international": 0,
       "is_division_game": 1,
       "top_features": {
-        "elo_gap": -392.46,
+        "elo_gap": -346.73,
         "home_off_epa_per_play_r8": -0.15,
-        "away_off_epa_per_play_r8": 0.11,
+        "away_off_epa_per_play_r8": 0.06,
         "home_def_epa_per_play_r8": 0.02,
         "away_def_epa_per_play_r8": -0.1,
         "home_qb_epa_per_att_r8": -0.23,
-        "away_qb_epa_per_att_r8": 0.25,
+        "away_qb_epa_per_att_r8": 0.15,
         "home_qb_start_share": 0.12,
         "away_qb_start_share": 1.0,
         "rest_diff": 0.0,
         "h2h_avg_margin": -13.7,
         "h2h_n_games": 7.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_18_LAC_DEN",
@@ -4523,22 +3769,22 @@
       "game_date": "2027-01-10",
       "home_team": "DEN",
       "away_team": "LAC",
-      "predicted_home_score": 27,
+      "predicted_home_score": 29,
       "predicted_away_score": 18,
-      "predicted_total": 45,
-      "predicted_spread": 9,
+      "predicted_total": 47,
+      "predicted_spread": 11,
       "range_home": [
         22,
-        36
+        31
       ],
       "range_away": [
-        14,
-        21
+        16,
+        20
       ],
-      "confidence_score": 0.7978,
+      "confidence_score": 0.855,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.6398,
+        "model_agreement": 0.7438,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 1.0
       },
@@ -4553,21 +3799,21 @@
       "is_international": 0,
       "is_division_game": 1,
       "top_features": {
-        "elo_gap": 375.46,
-        "home_off_epa_per_play_r8": -0.02,
+        "elo_gap": 409.19,
+        "home_off_epa_per_play_r8": 0.0,
         "away_off_epa_per_play_r8": -0.15,
-        "home_def_epa_per_play_r8": -0.03,
-        "away_def_epa_per_play_r8": 0.04,
-        "home_qb_epa_per_att_r8": -0.02,
-        "away_qb_epa_per_att_r8": -0.22,
+        "home_def_epa_per_play_r8": -0.06,
+        "away_def_epa_per_play_r8": 0.06,
+        "home_qb_epa_per_att_r8": 0.04,
+        "away_qb_epa_per_att_r8": -0.19,
         "home_qb_start_share": 1.0,
-        "away_qb_start_share": 0.12,
+        "away_qb_start_share": 0.88,
         "rest_diff": 0.0,
         "h2h_avg_margin": 4.17,
         "h2h_n_games": 7.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_18_LV_KC",
@@ -4582,17 +3828,17 @@
       "predicted_total": 45,
       "predicted_spread": 9,
       "range_home": [
-        24,
-        29
+        23,
+        28
       ],
       "range_away": [
-        16,
-        22
+        12,
+        20
       ],
-      "confidence_score": 0.8504,
+      "confidence_score": 0.8395,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.814,
+        "model_agreement": 0.7943,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.7118
       },
@@ -4607,12 +3853,12 @@
       "is_international": 0,
       "is_division_game": 1,
       "top_features": {
-        "elo_gap": 205.46,
-        "home_off_epa_per_play_r8": 0.1,
+        "elo_gap": 256.87,
+        "home_off_epa_per_play_r8": 0.09,
         "away_off_epa_per_play_r8": -0.04,
-        "home_def_epa_per_play_r8": -0.09,
+        "home_def_epa_per_play_r8": -0.11,
         "away_def_epa_per_play_r8": 0.15,
-        "home_qb_epa_per_att_r8": 0.16,
+        "home_qb_epa_per_att_r8": 0.17,
         "away_qb_epa_per_att_r8": 0.09,
         "home_qb_start_share": 1.0,
         "away_qb_start_share": 0.38,
@@ -4620,8 +3866,8 @@
         "h2h_avg_margin": 4.91,
         "h2h_n_games": 7.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_18_MIA_NE",
@@ -4631,22 +3877,22 @@
       "game_date": "2027-01-10",
       "home_team": "NE",
       "away_team": "MIA",
-      "predicted_home_score": 25,
-      "predicted_away_score": 16,
+      "predicted_home_score": 24,
+      "predicted_away_score": 17,
       "predicted_total": 41,
-      "predicted_spread": 9,
+      "predicted_spread": 7,
       "range_home": [
-        18,
-        28
+        19,
+        25
       ],
       "range_away": [
-        11,
-        19
+        12,
+        18
       ],
-      "confidence_score": 0.7759,
+      "confidence_score": 0.844,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.6881,
+        "model_agreement": 0.8118,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.6771
       },
@@ -4661,21 +3907,21 @@
       "is_international": 0,
       "is_division_game": 1,
       "top_features": {
-        "elo_gap": 314.49,
-        "home_off_epa_per_play_r8": 0.07,
-        "away_off_epa_per_play_r8": -0.11,
+        "elo_gap": 354.73,
+        "home_off_epa_per_play_r8": 0.06,
+        "away_off_epa_per_play_r8": -0.1,
         "home_def_epa_per_play_r8": 0.04,
-        "away_def_epa_per_play_r8": -0.0,
-        "home_qb_epa_per_att_r8": 0.21,
-        "away_qb_epa_per_att_r8": -0.22,
-        "home_qb_start_share": 0.0,
-        "away_qb_start_share": 0.38,
+        "away_def_epa_per_play_r8": 0.04,
+        "home_qb_epa_per_att_r8": 0.19,
+        "away_qb_epa_per_att_r8": -0.17,
+        "home_qb_start_share": 0.12,
+        "away_qb_start_share": 0.5,
         "rest_diff": 0.0,
         "h2h_avg_margin": 1.34,
         "h2h_n_games": 7.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_18_NYJ_BUF",
@@ -4685,22 +3931,22 @@
       "game_date": "2027-01-10",
       "home_team": "BUF",
       "away_team": "NYJ",
-      "predicted_home_score": 28,
+      "predicted_home_score": 27,
       "predicted_away_score": 17,
-      "predicted_total": 45,
-      "predicted_spread": 11,
+      "predicted_total": 44,
+      "predicted_spread": 10,
       "range_home": [
         23,
-        30
+        28
       ],
       "range_away": [
-        11,
-        18
+        14,
+        19
       ],
-      "confidence_score": 0.8397,
+      "confidence_score": 0.8779,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.7851,
+        "model_agreement": 0.8547,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.7465
       },
@@ -4715,12 +3961,12 @@
       "is_international": 0,
       "is_division_game": 1,
       "top_features": {
-        "elo_gap": 465.01,
+        "elo_gap": 433.56,
         "home_off_epa_per_play_r8": 0.08,
         "away_off_epa_per_play_r8": -0.01,
-        "home_def_epa_per_play_r8": -0.11,
+        "home_def_epa_per_play_r8": -0.12,
         "away_def_epa_per_play_r8": 0.06,
-        "home_qb_epa_per_att_r8": 0.06,
+        "home_qb_epa_per_att_r8": 0.05,
         "away_qb_epa_per_att_r8": 0.09,
         "home_qb_start_share": 1.0,
         "away_qb_start_share": 1.0,
@@ -4728,8 +3974,8 @@
         "h2h_avg_margin": 13.62,
         "h2h_n_games": 7.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_18_PHI_NYG",
@@ -4739,22 +3985,22 @@
       "game_date": "2027-01-10",
       "home_team": "NYG",
       "away_team": "PHI",
-      "predicted_home_score": 25,
+      "predicted_home_score": 26,
       "predicted_away_score": 19,
-      "predicted_total": 44,
-      "predicted_spread": 6,
+      "predicted_total": 45,
+      "predicted_spread": 7,
       "range_home": [
-        21,
-        28
+        20,
+        29
       ],
       "range_away": [
-        13,
-        21
+        12,
+        22
       ],
-      "confidence_score": 0.8269,
+      "confidence_score": 0.7825,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.7429,
+        "model_agreement": 0.6623,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.816
       },
@@ -4769,21 +4015,21 @@
       "is_international": 0,
       "is_division_game": 1,
       "top_features": {
-        "elo_gap": 197.92,
-        "home_off_epa_per_play_r8": 0.01,
-        "away_off_epa_per_play_r8": -0.12,
-        "home_def_epa_per_play_r8": -0.05,
+        "elo_gap": 201.55,
+        "home_off_epa_per_play_r8": 0.03,
+        "away_off_epa_per_play_r8": -0.08,
+        "home_def_epa_per_play_r8": 0.01,
         "away_def_epa_per_play_r8": 0.05,
-        "home_qb_epa_per_att_r8": 0.02,
-        "away_qb_epa_per_att_r8": -0.14,
-        "home_qb_start_share": 0.62,
-        "away_qb_start_share": 0.38,
+        "home_qb_epa_per_att_r8": 0.03,
+        "away_qb_epa_per_att_r8": -0.12,
+        "home_qb_start_share": 0.75,
+        "away_qb_start_share": 0.5,
         "rest_diff": 0.0,
         "h2h_avg_margin": -1.45,
         "h2h_n_games": 7.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_18_PIT_BAL",
@@ -4793,22 +4039,22 @@
       "game_date": "2027-01-10",
       "home_team": "BAL",
       "away_team": "PIT",
-      "predicted_home_score": 22,
-      "predicted_away_score": 21,
+      "predicted_home_score": 21,
+      "predicted_away_score": 22,
       "predicted_total": 43,
-      "predicted_spread": 1,
+      "predicted_spread": -1,
       "range_home": [
-        19,
-        29
+        17,
+        27
       ],
       "range_away": [
-        13,
-        28
+        18,
+        24
       ],
-      "confidence_score": 0.7548,
+      "confidence_score": 0.8296,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.5692,
+        "model_agreement": 0.7052,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.9722
       },
@@ -4823,21 +4069,21 @@
       "is_international": 0,
       "is_division_game": 1,
       "top_features": {
-        "elo_gap": -263.62,
+        "elo_gap": -284.58,
         "home_off_epa_per_play_r8": -0.09,
         "away_off_epa_per_play_r8": 0.01,
         "home_def_epa_per_play_r8": 0.03,
-        "away_def_epa_per_play_r8": -0.06,
+        "away_def_epa_per_play_r8": -0.07,
         "home_qb_epa_per_att_r8": -0.08,
-        "away_qb_epa_per_att_r8": 0.03,
+        "away_qb_epa_per_att_r8": 0.06,
         "home_qb_start_share": 0.25,
-        "away_qb_start_share": 0.12,
+        "away_qb_start_share": 0.25,
         "rest_diff": 3.0,
         "h2h_avg_margin": 1.6,
         "h2h_n_games": 7.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_18_SEA_LA",
@@ -4847,22 +4093,22 @@
       "game_date": "2027-01-10",
       "home_team": "LA",
       "away_team": "SEA",
-      "predicted_home_score": 26,
-      "predicted_away_score": 18,
-      "predicted_total": 44,
-      "predicted_spread": 8,
+      "predicted_home_score": 23,
+      "predicted_away_score": 20,
+      "predicted_total": 43,
+      "predicted_spread": 3,
       "range_home": [
-        20,
-        30
+        18,
+        25
       ],
       "range_away": [
-        14,
-        18
+        16,
+        22
       ],
-      "confidence_score": 0.8584,
+      "confidence_score": 0.8744,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.7668,
+        "model_agreement": 0.7959,
         "feature_completeness": 0.9555,
         "h2h_data_quality": 1.0
       },
@@ -4877,21 +4123,21 @@
       "is_international": 0,
       "is_division_game": 1,
       "top_features": {
-        "elo_gap": -0.01,
-        "home_off_epa_per_play_r8": 0.06,
-        "away_off_epa_per_play_r8": -0.05,
-        "home_def_epa_per_play_r8": -0.15,
-        "away_def_epa_per_play_r8": -0.07,
-        "home_qb_epa_per_att_r8": 0.11,
-        "away_qb_epa_per_att_r8": 0.0,
+        "elo_gap": -72.87,
+        "home_off_epa_per_play_r8": 0.05,
+        "away_off_epa_per_play_r8": -0.02,
+        "home_def_epa_per_play_r8": -0.12,
+        "away_def_epa_per_play_r8": -0.08,
+        "home_qb_epa_per_att_r8": 0.07,
+        "away_qb_epa_per_att_r8": 0.08,
         "home_qb_start_share": 1.0,
-        "away_qb_start_share": 0.5,
+        "away_qb_start_share": 0.62,
         "rest_diff": 0.0,
         "h2h_avg_margin": 0.88,
         "h2h_n_games": 7.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_18_SF_ARI",
@@ -4901,22 +4147,22 @@
       "game_date": "2027-01-10",
       "home_team": "ARI",
       "away_team": "SF",
-      "predicted_home_score": 23,
-      "predicted_away_score": 25,
+      "predicted_home_score": 22,
+      "predicted_away_score": 26,
       "predicted_total": 48,
-      "predicted_spread": -2,
+      "predicted_spread": -4,
       "range_home": [
-        19,
-        25
+        17,
+        24
       ],
       "range_away": [
-        23,
-        28
+        24,
+        30
       ],
-      "confidence_score": 0.8542,
+      "confidence_score": 0.8494,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.7972,
+        "model_agreement": 0.7887,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.7986
       },
@@ -4931,21 +4177,21 @@
       "is_international": 0,
       "is_division_game": 1,
       "top_features": {
-        "elo_gap": -537.2,
+        "elo_gap": -533.57,
         "home_off_epa_per_play_r8": -0.12,
-        "away_off_epa_per_play_r8": 0.14,
-        "home_def_epa_per_play_r8": 0.09,
+        "away_off_epa_per_play_r8": 0.16,
+        "home_def_epa_per_play_r8": 0.06,
         "away_def_epa_per_play_r8": -0.06,
-        "home_qb_epa_per_att_r8": -0.28,
-        "away_qb_epa_per_att_r8": 0.26,
-        "home_qb_start_share": 0.0,
+        "home_qb_epa_per_att_r8": -0.16,
+        "away_qb_epa_per_att_r8": 0.29,
+        "home_qb_start_share": 0.12,
         "away_qb_start_share": 0.88,
         "rest_diff": 0.0,
         "h2h_avg_margin": -3.96,
         "h2h_n_games": 7.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_18_TB_NO",
@@ -4956,21 +4202,21 @@
       "home_team": "NO",
       "away_team": "TB",
       "predicted_home_score": 23,
-      "predicted_away_score": 20,
-      "predicted_total": 43,
-      "predicted_spread": 3,
+      "predicted_away_score": 21,
+      "predicted_total": 44,
+      "predicted_spread": 2,
       "range_home": [
-        20,
+        18,
         26
       ],
       "range_away": [
-        18,
-        24
+        19,
+        25
       ],
-      "confidence_score": 0.8723,
+      "confidence_score": 0.8383,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.8208,
+        "model_agreement": 0.7589,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.8333
       },
@@ -4985,21 +4231,21 @@
       "is_international": 0,
       "is_division_game": 1,
       "top_features": {
-        "elo_gap": -66.4,
+        "elo_gap": -118.91,
         "home_off_epa_per_play_r8": -0.09,
-        "away_off_epa_per_play_r8": -0.03,
-        "home_def_epa_per_play_r8": 0.0,
-        "away_def_epa_per_play_r8": -0.05,
-        "home_qb_epa_per_att_r8": -0.04,
-        "away_qb_epa_per_att_r8": -0.24,
-        "home_qb_start_share": 0.0,
-        "away_qb_start_share": 0.62,
+        "away_off_epa_per_play_r8": -0.01,
+        "home_def_epa_per_play_r8": -0.03,
+        "away_def_epa_per_play_r8": -0.06,
+        "home_qb_epa_per_att_r8": -0.05,
+        "away_qb_epa_per_att_r8": -0.18,
+        "home_qb_start_share": 0.12,
+        "away_qb_start_share": 0.75,
         "rest_diff": 0.0,
         "h2h_avg_margin": -7.23,
         "h2h_n_games": 6.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     },
     {
       "game_id": "2026_18_TEN_HOU",
@@ -5009,22 +4255,22 @@
       "game_date": "2027-01-10",
       "home_team": "HOU",
       "away_team": "TEN",
-      "predicted_home_score": 27,
-      "predicted_away_score": 22,
-      "predicted_total": 49,
-      "predicted_spread": 5,
+      "predicted_home_score": 25,
+      "predicted_away_score": 21,
+      "predicted_total": 46,
+      "predicted_spread": 4,
       "range_home": [
-        21,
-        29
+        20,
+        27
       ],
       "range_away": [
-        18,
-        23
+        17,
+        22
       ],
-      "confidence_score": 0.8486,
+      "confidence_score": 0.8469,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.8014,
+        "model_agreement": 0.7982,
         "feature_completeness": 0.9863,
         "h2h_data_quality": 0.7465
       },
@@ -5039,21 +4285,21 @@
       "is_international": 0,
       "is_division_game": 1,
       "top_features": {
-        "elo_gap": 337.17,
-        "home_off_epa_per_play_r8": 0.08,
-        "away_off_epa_per_play_r8": -0.06,
-        "home_def_epa_per_play_r8": -0.03,
-        "away_def_epa_per_play_r8": 0.15,
-        "home_qb_epa_per_att_r8": 0.22,
-        "away_qb_epa_per_att_r8": -0.04,
+        "elo_gap": 256.79,
+        "home_off_epa_per_play_r8": 0.06,
+        "away_off_epa_per_play_r8": -0.03,
+        "home_def_epa_per_play_r8": -0.04,
+        "away_def_epa_per_play_r8": 0.14,
+        "home_qb_epa_per_att_r8": 0.18,
+        "away_qb_epa_per_att_r8": 0.01,
         "home_qb_start_share": 1.0,
         "away_qb_start_share": 1.0,
         "rest_diff": -1.0,
         "h2h_avg_margin": 9.59,
         "h2h_n_games": 7.0
       },
-      "model_version": "v2.0-20261202",
-      "generated_at": "2026-12-03T21:10:33.124678+00:00"
+      "model_version": "v2.0-20261208",
+      "generated_at": "2026-12-08T22:02:40.645481+00:00"
     }
   ]
 }
