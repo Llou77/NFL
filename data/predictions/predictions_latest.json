@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:51:09.705806+00:00",
+  "generated_at": "2026-12-17T01:54:41.619281+00:00",
   "model_version": "v2.0-20261216",
   "season": 2026,
   "n_games": 64,
@@ -57,7 +57,7 @@
         "h2h_n_games": 2.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_15_CHI_BUF",
@@ -112,7 +112,7 @@
         "h2h_n_games": 2.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_15_SEA_PHI",
@@ -167,7 +167,7 @@
         "h2h_n_games": 2.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_15_ATL_WAS",
@@ -222,7 +222,7 @@
         "h2h_n_games": 5.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_15_BAL_PIT",
@@ -233,9 +233,9 @@
       "home_team": "PIT",
       "away_team": "BAL",
       "predicted_home_score": 21,
-      "predicted_away_score": 18,
-      "predicted_total": 39,
-      "predicted_spread": 3,
+      "predicted_away_score": 19,
+      "predicted_total": 40,
+      "predicted_spread": 2,
       "range_home": [
         10,
         29
@@ -244,16 +244,16 @@
         16,
         22
       ],
-      "confidence_score": 0.7729,
+      "confidence_score": 0.7674,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.5947,
+        "model_agreement": 0.5847,
         "feature_completeness": 1.0,
         "h2h_data_quality": 0.9722
       },
       "book_spread": 2.5,
-      "book_total": 38.5,
-      "spread_edge": 0.5,
+      "book_total": 39.5,
+      "spread_edge": -0.5,
       "total_edge": 0.5,
       "spread_lean": "NONE",
       "total_lean": "NONE",
@@ -277,7 +277,7 @@
         "h2h_n_games": 7.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_15_CIN_CAR",
@@ -332,7 +332,7 @@
         "h2h_n_games": 3.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_15_CLE_NYG",
@@ -387,7 +387,7 @@
         "h2h_n_games": 3.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_15_DAL_LA",
@@ -402,18 +402,18 @@
       "predicted_total": 54,
       "predicted_spread": 4,
       "range_home": [
-        20,
+        22,
         30
       ],
       "range_away": [
         22,
-        29
+        28
       ],
-      "confidence_score": 0.7871,
+      "confidence_score": 0.8281,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.7116,
-        "feature_completeness": 0.9692,
+        "model_agreement": 0.7692,
+        "feature_completeness": 1.0,
         "h2h_data_quality": 0.7
       },
       "book_spread": 3.5,
@@ -442,7 +442,7 @@
         "h2h_n_games": 3.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_15_DEN_LV",
@@ -452,10 +452,10 @@
       "game_date": "2026-12-20",
       "home_team": "LV",
       "away_team": "DEN",
-      "predicted_home_score": 20,
+      "predicted_home_score": 19,
       "predicted_away_score": 27,
-      "predicted_total": 47,
-      "predicted_spread": -7,
+      "predicted_total": 46,
+      "predicted_spread": -8,
       "range_home": [
         15,
         22
@@ -464,17 +464,17 @@
         21,
         27
       ],
-      "confidence_score": 0.8809,
+      "confidence_score": 0.8843,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.7834,
+        "model_agreement": 0.7896,
         "feature_completeness": 1.0,
         "h2h_data_quality": 1.0
       },
-      "book_spread": -6.5,
+      "book_spread": -7.0,
       "book_total": 45.5,
-      "spread_edge": -0.5,
-      "total_edge": 1.5,
+      "spread_edge": -1.0,
+      "total_edge": 0.5,
       "spread_lean": "NONE",
       "total_lean": "NONE",
       "is_dome": 1,
@@ -483,7 +483,7 @@
       "is_division_game": 1,
       "top_features": {
         "elo_gap": -335.65,
-        "elo_vs_spread": -6.93,
+        "elo_vs_spread": -6.43,
         "home_off_epa_per_play_r8": -0.05,
         "away_off_epa_per_play_r8": 0.02,
         "home_def_epa_per_play_r8": 0.14,
@@ -497,7 +497,7 @@
         "h2h_n_games": 7.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_15_DET_MIN",
@@ -508,27 +508,27 @@
       "home_team": "MIN",
       "away_team": "DET",
       "predicted_home_score": 26,
-      "predicted_away_score": 21,
-      "predicted_total": 47,
-      "predicted_spread": 5,
+      "predicted_away_score": 20,
+      "predicted_total": 46,
+      "predicted_spread": 6,
       "range_home": [
         24,
-        28
+        27
       ],
       "range_away": [
         15,
         21
       ],
-      "confidence_score": 0.8989,
+      "confidence_score": 0.8959,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.8428,
+        "model_agreement": 0.8372,
         "feature_completeness": 1.0,
         "h2h_data_quality": 0.9028
       },
       "book_spread": 4.5,
-      "book_total": 45.5,
-      "spread_edge": 0.5,
+      "book_total": 44.5,
+      "spread_edge": 1.5,
       "total_edge": 1.5,
       "spread_lean": "NONE",
       "total_lean": "NONE",
@@ -552,7 +552,7 @@
         "h2h_n_games": 7.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_15_IND_TEN",
@@ -562,29 +562,29 @@
       "game_date": "2026-12-20",
       "home_team": "TEN",
       "away_team": "IND",
-      "predicted_home_score": 26,
-      "predicted_away_score": 24,
-      "predicted_total": 50,
-      "predicted_spread": 2,
+      "predicted_home_score": 24,
+      "predicted_away_score": 25,
+      "predicted_total": 49,
+      "predicted_spread": -1,
       "range_home": [
-        21,
-        27
+        19,
+        26
       ],
       "range_away": [
-        13,
-        24
+        15,
+        26
       ],
-      "confidence_score": 0.8021,
+      "confidence_score": 0.8026,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.7235,
+        "model_agreement": 0.7245,
         "feature_completeness": 1.0,
         "h2h_data_quality": 0.6944
       },
-      "book_spread": 1.5,
+      "book_spread": -1.5,
       "book_total": 48.5,
       "spread_edge": 0.5,
-      "total_edge": 1.5,
+      "total_edge": 0.5,
       "spread_lean": "NONE",
       "total_lean": "NONE",
       "is_dome": 0,
@@ -593,7 +593,7 @@
       "is_division_game": 1,
       "top_features": {
         "elo_gap": -110.92,
-        "elo_vs_spread": -5.94,
+        "elo_vs_spread": -2.94,
         "home_off_epa_per_play_r8": 0.02,
         "away_off_epa_per_play_r8": -0.13,
         "home_def_epa_per_play_r8": 0.15,
@@ -607,7 +607,7 @@
         "h2h_n_games": 7.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_15_JAX_HOU",
@@ -617,10 +617,10 @@
       "game_date": "2026-12-20",
       "home_team": "HOU",
       "away_team": "JAX",
-      "predicted_home_score": 24,
+      "predicted_home_score": 23,
       "predicted_away_score": 19,
-      "predicted_total": 43,
-      "predicted_spread": 5,
+      "predicted_total": 42,
+      "predicted_spread": 4,
       "range_home": [
         15,
         25
@@ -629,17 +629,17 @@
         13,
         22
       ],
-      "confidence_score": 0.8098,
+      "confidence_score": 0.8213,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.6542,
+        "model_agreement": 0.675,
         "feature_completeness": 1.0,
         "h2h_data_quality": 1.0
       },
-      "book_spread": 3.5,
+      "book_spread": 3.0,
       "book_total": 42.5,
-      "spread_edge": 1.5,
-      "total_edge": 0.5,
+      "spread_edge": 1.0,
+      "total_edge": -0.5,
       "spread_lean": "NONE",
       "total_lean": "NONE",
       "is_dome": 1,
@@ -648,7 +648,7 @@
       "is_division_game": 1,
       "top_features": {
         "elo_gap": -221.36,
-        "elo_vs_spread": -12.35,
+        "elo_vs_spread": -11.85,
         "home_off_epa_per_play_r8": 0.05,
         "away_off_epa_per_play_r8": 0.05,
         "home_def_epa_per_play_r8": 0.02,
@@ -662,7 +662,7 @@
         "h2h_n_games": 7.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_15_MIA_GB",
@@ -717,7 +717,7 @@
         "h2h_n_games": 3.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_15_NO_TB",
@@ -772,7 +772,7 @@
         "h2h_n_games": 6.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_15_NYJ_ARI",
@@ -827,7 +827,7 @@
         "h2h_n_games": 3.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_15_NE_KC",
@@ -837,28 +837,28 @@
       "game_date": "2026-12-21",
       "home_team": "KC",
       "away_team": "NE",
-      "predicted_home_score": 26,
+      "predicted_home_score": 25,
       "predicted_away_score": 13,
-      "predicted_total": 39,
-      "predicted_spread": 13,
+      "predicted_total": 38,
+      "predicted_spread": 12,
       "range_home": [
         23,
         27
       ],
       "range_away": [
-        7,
+        6,
         16
       ],
-      "confidence_score": 0.7558,
+      "confidence_score": 0.747,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.7742,
+        "model_agreement": 0.7583,
         "feature_completeness": 1.0,
         "h2h_data_quality": 0.2
       },
       "book_spread": 10.5,
-      "book_total": 38.5,
-      "spread_edge": 2.5,
+      "book_total": 37.5,
+      "spread_edge": 1.5,
       "total_edge": 0.5,
       "spread_lean": "NONE",
       "total_lean": "NONE",
@@ -882,7 +882,7 @@
         "h2h_n_games": 2.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_16_HOU_PHI",
@@ -937,7 +937,7 @@
         "h2h_n_games": 2.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_16_BUF_DEN",
@@ -992,7 +992,7 @@
         "h2h_n_games": 4.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_16_GB_CHI",
@@ -1047,7 +1047,7 @@
         "h2h_n_games": 8.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_16_LA_SEA",
@@ -1067,13 +1067,13 @@
       ],
       "range_away": [
         18,
-        21
+        22
       ],
-      "confidence_score": 0.8856,
+      "confidence_score": 0.8813,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.8089,
-        "feature_completeness": 0.9692,
+        "model_agreement": 0.7842,
+        "feature_completeness": 1.0,
         "h2h_data_quality": 1.0
       },
       "book_spread": 4.5,
@@ -1102,7 +1102,7 @@
         "h2h_n_games": 7.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_16_CIN_IND",
@@ -1157,7 +1157,7 @@
         "h2h_n_games": 2.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_16_WAS_MIN",
@@ -1212,7 +1212,7 @@
         "h2h_n_games": 2.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_16_ARI_NO",
@@ -1267,7 +1267,7 @@
         "h2h_n_games": 2.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_16_CAR_PIT",
@@ -1277,28 +1277,28 @@
       "game_date": "2026-12-27",
       "home_team": "PIT",
       "away_team": "CAR",
-      "predicted_home_score": 23,
-      "predicted_away_score": 22,
+      "predicted_home_score": 24,
+      "predicted_away_score": 21,
       "predicted_total": 45,
-      "predicted_spread": 1,
+      "predicted_spread": 3,
       "range_home": [
         15,
         24
       ],
       "range_away": [
         19,
-        26
+        25
       ],
-      "confidence_score": 0.7296,
-      "confidence_label": "MEDIUM",
+      "confidence_score": 0.7421,
+      "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.7265,
+        "model_agreement": 0.7493,
         "feature_completeness": 1.0,
         "h2h_data_quality": 0.2
       },
-      "book_spread": 1.5,
+      "book_spread": 2.5,
       "book_total": 43.5,
-      "spread_edge": -0.5,
+      "spread_edge": 0.5,
       "total_edge": 1.5,
       "spread_lean": "NONE",
       "total_lean": "NONE",
@@ -1308,7 +1308,7 @@
       "is_division_game": 0,
       "top_features": {
         "elo_gap": 66.73,
-        "elo_vs_spread": 1.17,
+        "elo_vs_spread": 0.17,
         "home_off_epa_per_play_r8": -0.05,
         "away_off_epa_per_play_r8": 0.05,
         "home_def_epa_per_play_r8": -0.06,
@@ -1322,7 +1322,7 @@
         "h2h_n_games": 2.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_16_CLE_BAL",
@@ -1377,7 +1377,7 @@
         "h2h_n_games": 7.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_16_JAX_DAL",
@@ -1432,7 +1432,7 @@
         "h2h_n_games": 2.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_16_LAC_MIA",
@@ -1487,7 +1487,7 @@
         "h2h_n_games": 4.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_16_NE_NYJ",
@@ -1542,7 +1542,7 @@
         "h2h_n_games": 7.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_16_SF_KC",
@@ -1597,7 +1597,7 @@
         "h2h_n_games": 5.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_16_TB_ATL",
@@ -1652,7 +1652,7 @@
         "h2h_n_games": 7.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_16_TEN_LV",
@@ -1707,7 +1707,7 @@
         "h2h_n_games": 2.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_16_NYG_DET",
@@ -1762,7 +1762,7 @@
         "h2h_n_games": 2.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_17_BAL_CIN",
@@ -1816,7 +1816,7 @@
         "h2h_n_games": 7.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_17_BUF_MIA",
@@ -1870,7 +1870,7 @@
         "h2h_n_games": 7.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_17_DEN_NE",
@@ -1924,7 +1924,7 @@
         "h2h_n_games": 3.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_17_DET_CHI",
@@ -1978,7 +1978,7 @@
         "h2h_n_games": 7.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_17_IND_CLE",
@@ -2032,7 +2032,7 @@
         "h2h_n_games": 2.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_17_KC_LAC",
@@ -2086,7 +2086,7 @@
         "h2h_n_games": 7.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_17_LA_TB",
@@ -2108,11 +2108,11 @@
         21,
         26
       ],
-      "confidence_score": 0.8646,
+      "confidence_score": 0.884,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.8054,
-        "feature_completeness": 0.9555,
+        "model_agreement": 0.8238,
+        "feature_completeness": 0.9863,
         "h2h_data_quality": 0.9
       },
       "book_spread": null,
@@ -2140,7 +2140,7 @@
         "h2h_n_games": 5.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_17_LV_ARI",
@@ -2194,7 +2194,7 @@
         "h2h_n_games": 2.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_17_MIN_NYJ",
@@ -2248,7 +2248,7 @@
         "h2h_n_games": 3.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_17_NO_ATL",
@@ -2302,7 +2302,7 @@
         "h2h_n_games": 7.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_17_NYG_DAL",
@@ -2356,7 +2356,7 @@
         "h2h_n_games": 7.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_17_PHI_SF",
@@ -2410,7 +2410,7 @@
         "h2h_n_games": 5.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_17_PIT_TEN",
@@ -2464,7 +2464,7 @@
         "h2h_n_games": 3.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_17_SEA_CAR",
@@ -2518,7 +2518,7 @@
         "h2h_n_games": 3.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_17_WAS_JAX",
@@ -2572,7 +2572,7 @@
         "h2h_n_games": 2.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_17_HOU_GB",
@@ -2626,7 +2626,7 @@
         "h2h_n_games": 3.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_18_ATL_CAR",
@@ -2680,7 +2680,7 @@
         "h2h_n_games": 7.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_18_CHI_MIN",
@@ -2734,7 +2734,7 @@
         "h2h_n_games": 7.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_18_CLE_CIN",
@@ -2788,7 +2788,7 @@
         "h2h_n_games": 7.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_18_DAL_WAS",
@@ -2842,7 +2842,7 @@
         "h2h_n_games": 7.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_18_DET_GB",
@@ -2896,7 +2896,7 @@
         "h2h_n_games": 7.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_18_JAX_IND",
@@ -2950,7 +2950,7 @@
         "h2h_n_games": 7.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_18_LAC_DEN",
@@ -3004,7 +3004,7 @@
         "h2h_n_games": 7.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_18_LV_KC",
@@ -3058,7 +3058,7 @@
         "h2h_n_games": 7.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_18_MIA_NE",
@@ -3112,7 +3112,7 @@
         "h2h_n_games": 7.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_18_NYJ_BUF",
@@ -3166,7 +3166,7 @@
         "h2h_n_games": 7.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_18_PHI_NYG",
@@ -3220,7 +3220,7 @@
         "h2h_n_games": 7.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_18_PIT_BAL",
@@ -3274,7 +3274,7 @@
         "h2h_n_games": 7.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_18_SEA_LA",
@@ -3284,23 +3284,23 @@
       "game_date": "2027-01-10",
       "home_team": "LA",
       "away_team": "SEA",
-      "predicted_home_score": 20,
+      "predicted_home_score": 21,
       "predicted_away_score": 22,
-      "predicted_total": 42,
-      "predicted_spread": -2,
+      "predicted_total": 43,
+      "predicted_spread": -1,
       "range_home": [
-        16,
-        22
+        17,
+        23
       ],
       "range_away": [
         18,
         24
       ],
-      "confidence_score": 0.877,
+      "confidence_score": 0.8926,
       "confidence_label": "HIGH",
       "confidence_breakdown": {
-        "model_agreement": 0.8006,
-        "feature_completeness": 0.9555,
+        "model_agreement": 0.8122,
+        "feature_completeness": 0.9863,
         "h2h_data_quality": 1.0
       },
       "book_spread": null,
@@ -3328,7 +3328,7 @@
         "h2h_n_games": 7.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_18_SF_ARI",
@@ -3382,7 +3382,7 @@
         "h2h_n_games": 7.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_18_TB_NO",
@@ -3436,7 +3436,7 @@
         "h2h_n_games": 6.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     },
     {
       "game_id": "2026_18_TEN_HOU",
@@ -3490,7 +3490,7 @@
         "h2h_n_games": 7.0
       },
       "model_version": "v2.0-20261216",
-      "generated_at": "2026-12-16T04:51:09.705806+00:00"
+      "generated_at": "2026-12-17T01:54:41.619281+00:00"
     }
   ]
 }
